@@ -1,4 +1,7 @@
+import { connect } from "cloudflare:sockets"
+
 import jwt from "jsonwebtoken"
+import { Client } from "tunnelfetch"
 import { parse as htmlParse } from "node-html-parser"
 import { parseCookie, stringifySetCookie } from "cookie"
 
@@ -20,15 +23,15 @@ class HttpError extends Error {
   }
 }
 
-async function getImageLinkFromCharacterName(characterName) {
-  console.log("Finding image link for character: " + characterName)
+async function getImageLinkFromCharacterName(characterName, proxy) {
+  const client = new Client({ connect, proxy })
 
-  const response = await fetch(
+  const response = await client.fetch(
     "https://duckduckgo.com/?q=" + encodeURIComponent(characterName),
   )
 
   if (!response.ok) {
-    console.log(response.status + " " + response.statusText)
+    console.log("Response Status: " + response.status)
     return new HttpError("Failed to fetch DuckDuckGo Page", 502)
   }
 
@@ -151,14 +154,33 @@ export default {
           )
         }
 
-        const result = await getImageLinkFromCharacterName(characterName)
+        const maxTries = 3
+        let imageLink = null
 
-        if (result instanceof HttpError) {
+        for (let i = 1; i <= maxTries; i++) {
+          const attempt = i + "/" + maxTries
+
+          console.log(attempt + " Finding logo for: " + characterName)
+
+          const proxy = JSON.parse(env.PROXY_URLS || "[]")[i - 1]
+
+          const result = await getImageLinkFromCharacterName(
+            characterName,
+            proxy,
+          )
+
+          const resultIsError = result instanceof HttpError
+
+          if (!resultIsError) {
+            imageLink = result
+            break
+          }
+
           const { message, status } = result
-          return Response.json({ error: message }, { status })
-        }
 
-        const imageLink = result
+          if (i === maxTries || status === 404)
+            return Response.json({ error: message }, { status })
+        }
 
         console.log("Character found: " + imageLink)
 
