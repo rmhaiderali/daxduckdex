@@ -1337,7 +1337,7 @@ class RedditSubmissionManager {
     //   return
     // }
 
-    // this.setSubmitLoading(true)
+    this.setSubmitLoading(true)
 
     // const ddgExists = await this.checkDuckDuckGoExists(characterName)
     // if (!ddgExists) {
