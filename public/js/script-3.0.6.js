@@ -4,7 +4,7 @@ const API_BASE = ""
 class DaxDuckDex {
   constructor() {
     const { searchParams } = new URL(location.href)
-    const searchParamsKeys = searchParams.keys()
+    const searchParamsKeys = Array.from(searchParams.keys())
 
     const hasShowAllAtOnce = searchParamsKeys.some((key) =>
       key.match(/^showAllAtOnce$/i),
@@ -60,7 +60,7 @@ class DaxDuckDex {
     this.loadViewPreferences()
     this.loadCharacters()
     this.loadArchives()
-    this.startAutoRefresh()
+    // this.startAutoRefresh()
   }
 
   cacheDOM() {
@@ -1064,7 +1064,6 @@ class DaxDuckDex {
   }
 
   async checkForUpdates() {
-    return
     try {
       const timestamp = Date.now()
       const response = await fetch(
