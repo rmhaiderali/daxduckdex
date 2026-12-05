@@ -772,7 +772,7 @@ class DaxDuckDex {
                     
                     <div class="modal-ddg-section" ${!tags?.length ? 'style="margin-top: 15px;"' : ""}>
                         <a class="modal-ddg-link" 
-                           href="https://duckduckgo.com/?q=${encodeURIComponent(name.replace(/\./g, ""))}" 
+                           href="https://duckduckgo.com/?q=${encodeURIComponent(name)}" 
                            target="_blank" 
                            rel="noopener noreferrer" 
                            title="Search on DuckDuckGo">
