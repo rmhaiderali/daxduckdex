@@ -1,6 +1,6 @@
 import insertCharacterSql from "../sql/insert-character.sql"
 
-export default async function insertCharsAndDeleteCachedChars(env, characters) {
+export default async function insertCharsAndDelCharsCache(env, characters) {
   const stmt = env.DB.prepare(insertCharacterSql)
 
   const stmts = characters.map((character) =>

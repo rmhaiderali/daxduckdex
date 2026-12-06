@@ -29,6 +29,13 @@
       "remote": true,
     },
   ],
+  "rules": [
+    {
+      "type": "Text",
+      "globs": ["**/*.mustache"],
+      "fallthrough": true,
+    },
+  ],
   /**
    * Smart Placement
    * https://developers.cloudflare.com/workers/configuration/smart-placement/#smart-placement

@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>DuckDuckGo Easter Egg Logos Archive</title>
+    <style>
+      html {
+        color-scheme: light dark;
+      }
+
+      body {
+        margin: 14px;
+        background: #282828;
+      }
+
+      .container {
+        gap: 8px;
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+      }
+
+      img {
+        width: 150px;
+        height: 150px;
+        display: block;
+      }
+
+      p {
+        font-size: 18px;
+        text-align: center;
+        margin: 16px 0 14px;
+      }
+    </style>
+  </head>
+  <body>
+    {{#count}}
+      <p>{{count}} characters</p>
+    {{/count}}
+    <div class="container">
+      {{#characters}}
+        <a href="{{search}}" target="_blank" rel="noopener noreferrer">
+          <img src="{{url}}" title="{{name}}" loading="lazy" />
+        </a>
+      {{/characters}}
+      {{^characters}}
+        <p>No logos found</p>
+      {{/characters}}
+    </div>
+  </body>
+</html>

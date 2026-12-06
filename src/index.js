@@ -1,16 +1,18 @@
 import { connect } from "cloudflare:sockets"
 
 import jwt from "jsonwebtoken"
+import mustache from "mustache"
 import { Client } from "tunnelfetch"
 import { parse as htmlParse } from "node-html-parser"
 import { parseCookie, stringifySetCookie } from "cookie"
 
-import selectCharacters from "./utils/select-chars.js"
-import insertUserAndDeleteCachedChars from "./utils/insert-user-and-delete-cached-chars.js"
-import insertCharsAndDeleteCachedChars from "./utils/insert-chars-and-delete-cached-chars.js"
+import selectCharsAndSetCharsCache from "./utils/select-chars-and-set-chars-cache.js"
+import insertUserAndDelCharsCache from "./utils/insert-user-and-del-chars-cache.js"
+import insertCharsAndDelCharsCache from "./utils/insert-chars-and-del-chars-cache.js"
 
-import insertKvSql from "./sql/insert-kv.sql"
 import selectKvSql from "./sql/select-kv.sql"
+
+import archiveTemplate from "./templates/archive.mustache"
 
 function removeAccents(str) {
   return str?.normalize?.("NFD").replace(/[\u0300-\u036f]/g, "")
@@ -92,25 +94,48 @@ export default {
         }
       }
 
+      if (url.pathname === "/archive") {
+        const result = await env.DB.prepare(selectKvSql)
+          .bind("characters")
+          .first()
+
+        const charsFromCache = result?.value
+
+        const { characters, count } = charsFromCache
+          ? JSON.parse(charsFromCache)
+          : await selectCharsAndSetCharsCache(env)
+
+        characters.forEach((c) => {
+          c.search = "https://duckduckgo.com/?q=" + encodeURIComponent(c.name)
+        })
+
+        characters.reverse()
+
+        const html = mustache.render(archiveTemplate, { characters, count })
+
+        const headers = new Headers()
+        headers.set("Content-Type", "text/html")
+
+        return new Response(html, { headers })
+      }
+
       if (url.pathname === "/api/characters") {
         const result = await env.DB.prepare(selectKvSql)
           .bind("characters")
           .first()
 
-        const charsFromDB = result?.value
+        const charsFromCache = result?.value
 
-        if (charsFromDB) {
+        if (charsFromCache) {
           console.log("Serving cached characters")
-          return new Response(charsFromDB, {
-            headers: { "Content-Type": "application/json" },
-          })
+
+          const headers = new Headers()
+          headers.set("Content-Type", "application/json")
+
+          return new Response(charsFromCache, { headers })
         }
 
-        const characters = await selectCharacters(env)
-
-        await env.DB.prepare(insertKvSql)
-          .bind("characters", JSON.stringify(characters))
-          .run()
+        const characters = await selectCharsAndSetCharsCache(env)
 
         console.log("Serving fresh characters")
 
@@ -198,7 +223,7 @@ export default {
 
         const [date, time] = new Date().toISOString().split(/T|\./)
 
-        await insertCharsAndDeleteCachedChars(env, [
+        await insertCharsAndDelCharsCache(env, [
           {
             id: null,
             name: characterName,
@@ -293,7 +318,7 @@ export default {
 
         if (!id || !username) return Response.json(null, { status: 500 })
 
-        await insertUserAndDeleteCachedChars(env, {
+        await insertUserAndDelCharsCache(env, {
           id,
           name: username,
           provider: "discord",

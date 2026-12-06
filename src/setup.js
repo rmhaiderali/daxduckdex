@@ -1,5 +1,5 @@
 import insertUsers from "./utils/insert-users.js"
-import insertChars from "./utils/insert-chars-and-delete-cached-chars.js"
+import insertChars from "./utils/insert-chars-and-del-chars-cache.js"
 
 import userids from "../scripts/userids.json"
 import { characters } from "../public/api-old/characters.json"

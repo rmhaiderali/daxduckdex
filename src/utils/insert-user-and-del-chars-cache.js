@@ -3,7 +3,7 @@ import insertUserSql from "../sql/insert-user.sql"
 const selectUserSql = "SELECT name FROM users WHERE id = ? AND provider = ?"
 const updateUserSql = "UPDATE users SET name = ? WHERE id = ? AND provider = ?"
 
-export default async function insertUserAndDeleteCachedChars(env, user) {
+export default async function insertUserAndDelCharsCache(env, user) {
   const result = await env.DB.prepare(selectUserSql)
     .bind(user.id, user.provider)
     .first()
