@@ -15,9 +15,23 @@
     "jsonwebtoken": "^9.0.3",
     "mustache": "^4.2.0",
     "node-html-parser": "^9.0.7",
+    "prettier-plugin-mustache": "^0.2.3",
     "tunnelfetch": "^1.13.1"
   },
   "prettier": {
-    "semi": false
+    "semi": false,
+    "plugins": [
+      "prettier-plugin-mustache"
+    ],
+    "overrides": [
+      {
+        "files": [
+          "*.mustache"
+        ],
+        "options": {
+          "parser": "mustache"
+        }
+      }
+    ]
   }
 }

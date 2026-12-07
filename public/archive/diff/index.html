@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Archive Difference</title>
+    <style>
+      html {
+        height: 150vh;
+        color-scheme: light dark;
+      }
+
+      body {
+        margin: 0;
+        display: grid;
+      }
+
+      iframe {
+        border: none;
+        grid-area: 1 / 1;
+        background: transparent;
+      }
+
+      body :nth-child(2) {
+        filter: invert(1) opacity(0.5);
+      }
+    </style>
+  </head>
+  <body>
+    <iframe src="/archive"></iframe>
+    <iframe src="https://web.archive.org/web/20500000000000/https://daxduckdex.rmha62.workers.dev/archive"></iframe>
+    <script>
+      const html = document.documentElement
+      const iframes = document.querySelectorAll("iframe")
+
+      iframes.forEach((f) => (f.style.width = html.clientWidth + "px"))
+
+      window.addEventListener("message", ({ data }) => {
+        if (data?.height)
+          iframes.forEach((f) => (f.style.height = data.height + "px"))
+      })
+    </script>
+  </body>
+</html>

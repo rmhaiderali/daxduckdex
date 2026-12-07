@@ -6,12 +6,13 @@
     <title>DuckDuckGo Easter Egg Logos Archive</title>
     <style>
       html {
+        background: transparent;
         color-scheme: light dark;
       }
 
       body {
         margin: 14px;
-        background: #282828;
+        background: transparent;
       }
 
       .container {
@@ -33,6 +34,14 @@
         margin: 16px 0 14px;
       }
     </style>
+    <script>
+      const resizeObserver = new ResizeObserver((entries) => {
+        const height = document.documentElement.scrollHeight
+        window.parent.postMessage({ height }, "*")
+      })
+
+      resizeObserver.observe(document.documentElement)
+    </script>
   </head>
   <body>
     {{#count}}
