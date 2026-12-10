@@ -25,6 +25,12 @@ class HttpError extends Error {
   }
 }
 
+const serverError = "Internal server error"
+
+function errRes(message, options) {
+  return Response.json({ error: message }, options)
+}
+
 async function getImageLinkFromCharacterName(characterName, proxy) {
   const client = new Client({ connect, proxy })
 
@@ -90,7 +96,7 @@ export default {
 
           if (result) user = result
         } catch (error) {
-          return Response.json({ error: "Error while authenticating" })
+          return errRes("Error while authenticating")
         }
       }
 
@@ -143,8 +149,7 @@ export default {
       }
 
       if (url.pathname === "/submit/character") {
-        if (!user)
-          return Response.json({ error: "Not authenticated" }, { status: 401 })
+        if (!user) return errRes("Not authenticated", { status: 401 })
 
         const json = await request.json()
 
@@ -153,16 +158,10 @@ export default {
         )
 
         if (!characterName)
-          return Response.json(
-            { error: "Character name is required" },
-            { status: 400 },
-          )
+          return errRes("Character name is required", { status: 400 })
 
         if (characterName.length > 50)
-          return Response.json(
-            { error: "Character name too long" },
-            { status: 400 },
-          )
+          return errRes("Character name too long", { status: 400 })
 
         const { found } = await env.DB.prepare(
           "SELECT EXISTS(SELECT 1 FROM characters WHERE name = ? COLLATE NOCASE) AS found",
@@ -172,12 +171,8 @@ export default {
 
         const characterExistsMsg = "Character already exists with name: "
 
-        if (found) {
-          return Response.json(
-            { error: characterExistsMsg + characterName },
-            { status: 409 },
-          )
-        }
+        if (found)
+          return errRes(characterExistsMsg + characterName, { status: 409 })
 
         const maxTries = 3
         let imageLink = null
@@ -204,7 +199,7 @@ export default {
           const { message, status } = result
 
           if (i === maxTries || status === 404)
-            return Response.json({ error: message }, { status })
+            return errRes(message, { status })
         }
 
         console.log("Character found: " + imageLink)
@@ -216,10 +211,9 @@ export default {
           .first()
 
         if (sameUrlCharacter?.name)
-          return Response.json(
-            { error: characterExistsMsg + sameUrlCharacter.name },
-            { status: 409 },
-          )
+          return errRes(characterExistsMsg + sameUrlCharacter.name, {
+            status: 409,
+          })
 
         const [date, time] = new Date().toISOString().split(/T|\./)
 
@@ -240,7 +234,7 @@ export default {
       }
 
       if (url.pathname === "/auth/user") {
-        if (!user) return Response.json({ error: "Not authenticated" })
+        if (!user) return errRes("Not authenticated")
 
         return Response.json({ success: true, user })
       }
@@ -275,13 +269,30 @@ export default {
       }
 
       if (url.pathname === "/auth/callback") {
-        const { code, state } = params
+        const { code, state, error } = params
+
+        const clearOauthStateCookie = stringifySetCookie({
+          name: "oauth_state",
+          value: "",
+          path: "/",
+          maxAge: 0,
+          secure: true,
+          httpOnly: true,
+          sameSite: "Lax",
+        })
+
+        if (error) {
+          const headers = new Headers()
+          headers.set("Location", "/?returnTo=submit")
+          headers.set("Set-Cookie", clearOauthStateCookie)
+          return new Response(null, { status: 302, headers })
+        }
 
         if (!code || !state)
-          return Response.json({ error: "Missing parameters" }, { status: 400 })
+          return errRes("Missing parameters", { status: 400 })
 
         if (state !== cookies.oauth_state)
-          return Response.json({ error: "Invalid state" }, { status: 400 })
+          return errRes("Invalid state", { status: 400 })
 
         const client_id = env.DISCORD_CLIENT_ID
         const client_secret = env.DISCORD_CLIENT_SECRET
@@ -302,21 +313,21 @@ export default {
           headers: { "Content-Type": "application/x-www-form-urlencoded" },
         })
 
-        if (!tokenRes.ok) return new Response(null, { status: 500 })
+        if (!tokenRes.ok) return errRes(serverError, { status: 500 })
 
         const { access_token } = await tokenRes.json()
 
-        if (!access_token) return Response.json(null, { status: 500 })
+        if (!access_token) return errRes(serverError, { status: 500 })
 
         const userRes = await fetch("https://discord.com/api/users/@me", {
           headers: { Authorization: "Bearer " + access_token },
         })
 
-        if (!userRes.ok) return Response.json(null, { status: 500 })
+        if (!userRes.ok) return errRes(serverError, { status: 500 })
 
         const { id, username } = await userRes.json()
 
-        if (!id || !username) return Response.json(null, { status: 500 })
+        if (!id || !username) return errRes(serverError, { status: 500 })
 
         await insertUserAndDelCharsCache(env, {
           id,
@@ -339,22 +350,12 @@ export default {
           maxAge: 60 * 60 * 24,
         })
 
-        const clearOauthStateCookie = stringifySetCookie({
-          name: "oauth_state",
-          value: "",
-          path: "/",
-          maxAge: 0,
-          secure: true,
-          httpOnly: true,
-          sameSite: "Lax",
-        })
-
         const headers = new Headers()
         headers.set("Location", "/?returnTo=submit")
         headers.append("Set-Cookie", setTokenCookie)
         headers.append("Set-Cookie", clearOauthStateCookie)
 
-        return Response.json(null, { headers, status: 302 })
+        return new Response(null, { status: 302, headers })
       }
 
       if (url.pathname === "/auth/logout") {
@@ -373,13 +374,13 @@ export default {
           headers.append("Set-Cookie", clearCookie)
         }
 
-        return new Response(null, { headers, status: 200 })
+        return new Response(null, { status: 200, headers })
       }
 
       return new Response("Not Found", { status: 404 })
     } catch (e) {
       console.error(e)
-      return Response.json({ success: false }, { status: 500 })
+      return errRes(serverError, { status: 500 })
     }
   },
 }
