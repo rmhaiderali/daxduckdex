@@ -3,10 +3,11 @@ const API_BASE = ""
 
 class DaxDuckDex {
   constructor() {
-    this.version = "3.0.6"
+    this.upstreamVersion = "3.0.6"
+    this.version = "3.0.6.1"
     this.allCharacters = []
     this.filteredCharacters = []
-    this.isAscending = true
+    this.sortOrder = 0
     this.isGridView = true
     this.searchTimeout = null
     this.scrollTimeout = null
@@ -35,6 +36,8 @@ class DaxDuckDex {
           "daxduckdx-cache-time",
           "dax_archives_cache",
           "dax_archives_cache_time",
+          "daxduckdex-sortOrder",
+          "daxduckdex-viewMode",
         ]
         keysToClear.forEach((k) => localStorage.removeItem(k))
       }
@@ -171,7 +174,7 @@ class DaxDuckDex {
 
     const savedSortOrder = localStorage.getItem("daxduckdex-sortOrder")
     if (savedSortOrder) {
-      this.isAscending = savedSortOrder === "asc"
+      this.sortOrder = JSON.parse(savedSortOrder)
       this.updateSortOrderUI()
     }
   }
@@ -362,12 +365,22 @@ class DaxDuckDex {
 
   sortCharacters(characters) {
     return [...characters].sort((a, b) => {
-      const aValue = a.name.toLowerCase()
-      const bValue = b.name.toLowerCase()
-
-      if (aValue < bValue) return this.isAscending ? -1 : 1
-      if (aValue > bValue) return this.isAscending ? 1 : -1
-      return 0
+      switch (this.sortOrder) {
+        case 0: // A → Z
+          return a.name.localeCompare(b.name)
+        case 1: // Z → A
+          return b.name.localeCompare(a.name)
+        case 2: // Newest
+          return (
+            new Date(b.discovered_date) - new Date(a.discovered_date) ||
+            new Date(b.created_at) - new Date(a.created_at)
+          )
+        case 3: // Oldest
+          return (
+            new Date(a.discovered_date) - new Date(b.discovered_date) ||
+            new Date(a.created_at) - new Date(b.created_at)
+          )
+      }
     })
   }
 
@@ -431,7 +444,7 @@ class DaxDuckDex {
   updateViewModeUI() {
     if (this.isGridView) {
       this.dom.viewModeText.textContent = "Grid"
-      this.dom.viewModeIcon.textContent = "⚏"
+      this.dom.viewModeIcon.textContent = "☷"
       this.dom.gallery.classList.remove("list-view")
     } else {
       this.dom.viewModeText.textContent = "List"
@@ -441,18 +454,19 @@ class DaxDuckDex {
   }
 
   toggleSortOrder() {
-    this.isAscending = !this.isAscending
+    this.sortOrder = (this.sortOrder + 1) % 4
     this.updateSortOrderUI()
     this.filterAndSortCharacters()
-    localStorage.setItem(
-      "daxduckdex-sortOrder",
-      this.isAscending ? "asc" : "desc",
-    )
+    localStorage.setItem("daxduckdex-sortOrder", JSON.stringify(this.sortOrder))
   }
 
   updateSortOrderUI() {
-    this.dom.sortOrderText.textContent = this.isAscending ? "A → Z" : "Z → A"
-    this.dom.sortOrderIcon.textContent = this.isAscending ? "⬆️" : "⬇️"
+    this.dom.sortOrderText.textContent = ["A → Z", "Z → A", "Newest", "Oldest"][
+      this.sortOrder
+    ]
+    this.dom.sortOrderIcon.textContent = ["⬆️", "⬇️", "🆕", "🦕"][
+      this.sortOrder
+    ]
   }
 
   searchByDiscoverer(discovererName) {
@@ -911,7 +925,9 @@ class DaxDuckDex {
     try {
       this.dom.archivesLoading.style.display = "block"
 
-      const response = await fetch(`./holiday_logos-${this.version}.json`)
+      const response = await fetch(
+        `./holiday_logos-${this.upstreamVersion}.json`,
+      )
       if (!response.ok) throw new Error("Error loading archives")
 
       this.allArchives = await response.json()
