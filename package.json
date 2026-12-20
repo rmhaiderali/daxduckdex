@@ -2,12 +2,12 @@
   "name": "daxduckdex",
   "type": "module",
   "scripts": {
-    "deploy": "wrangler deploy",
-    "dev": "wrangler dev",
-    "start": "wrangler dev"
+    "dev": "cf dev",
+    "deploy": "cf deploy"
   },
   "devDependencies": {
-    "wrangler": "^4.149.0"
+    "cf": "^1.2.0",
+    "wrangler": "^4.176.0"
   },
   "dependencies": {
     "cookie": "^2.0.2",
