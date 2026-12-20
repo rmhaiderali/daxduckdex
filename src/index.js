@@ -112,12 +112,20 @@ export default {
           : await selectCharsAndSetCharsCache(env)
 
         characters.forEach((c) => {
-          c.search = "https://duckduckgo.com/?q=" + encodeURIComponent(c.name)
+          c.search =
+            "https://duckduckgo.com/?q=" +
+            encodeURIComponent(c.name).replaceAll("%20", "+")
         })
 
         characters.reverse()
 
-        const html = mustache.render(archiveTemplate, { characters, count })
+        const diff = params?.diff !== undefined
+
+        const html = mustache.render(archiveTemplate, {
+          diff,
+          count,
+          characters,
+        })
 
         const headers = new Headers()
         headers.set("Content-Type", "text/html")
