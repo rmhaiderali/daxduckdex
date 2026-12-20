@@ -1800,10 +1800,11 @@ header {
   justify-content: center;
   gap: var(--space-sm);
   background: linear-gradient(135deg, #3c43b0 0%, #5865f2 100%) !important;
+  background-origin: border-box !important;
   color: white !important;
   border: none !important;
   border-radius: 25px !important;
-  padding: 16px 16px !important;
+  padding: 16px 19px !important;
   font-weight: var(--font-semibold) !important;
   font-size: var(--text-lg) !important;
   cursor: pointer;
@@ -1839,7 +1840,8 @@ header {
 .reddit-login-btn:hover,
 #redditLoginBtn:hover,
 .btn.btn-primary:hover {
-  background: linear-gradient(135deg, #5865f2 0%, #3c43b0 100%) !important;
+  background: linear-gradient(135deg, #3c43b0 0%, #3c43b0 100%) !important;
+  background-origin: border-box !important;
   transform: translateY(-3px) !important;
   box-shadow: 0 8px 25px rgba(60, 67, 176, 0.5) !important;
   border-color: rgba(255, 255, 255, 0.2) !important;
