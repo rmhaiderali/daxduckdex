@@ -2,331 +2,595 @@
   {
     "date": "June 5, 2014",
     "event": "Reset the Net",
+    "only_white_bg": false,
     "local_image_path": "logos_archives/June_5,_2014_Reset_the_Net.png"
   },
   {
     "date": "April 28, 2014",
     "event": "Pocoyo",
+    "only_white_bg": false,
     "local_image_path": "logos_archives/April_28,_2014_Pocoyo.png"
   },
   {
     "date": "April 12, 2014",
-    "event": "Yuri\u0027s Night",
-    "local_image_path": "logos_archives/April_12,_2014_Yuri\u0027s_Night.png"
+    "event": "Yuri's Night",
+    "only_white_bg": false,
+    "local_image_path": "logos_archives/April_12,_2014_Yuri's_Night.png"
+  },
+  {
+    "date": "April 2, 2014",
+    "event": "46th anniversary of 2001: A Space Odyssey",
+    "only_white_bg": true,
+    "local_image_path": "logos_archives/April_2,_2014_46th_anniversary_of_2001__A_Space_Odyssey.png"
   },
   {
     "date": "March 31, 2014",
-    "event": "15th anniversary of The Matrix\u0027s release",
-    "local_image_path": "logos_archives/March_31,_2014_15th_anniversary_of_The_Matrix\u0027s_release.png"
+    "event": "15th anniversary of The Matrix's release",
+    "only_white_bg": false,
+    "local_image_path": "logos_archives/March_31,_2014_15th_anniversary_of_The_Matrix's_release.png"
   },
   {
     "date": "March 8, 2014",
-    "event": "International Women\u0027s Day",
-    "local_image_path": "logos_archives/March_8,_2014_International_Women\u0027s_Day.png"
+    "event": "International Women's Day",
+    "only_white_bg": false,
+    "local_image_path": "logos_archives/March_8,_2014_International_Women's_Day.png"
   },
   {
     "date": "February 14, 2014",
-    "event": "Valentine\u0027s Day",
-    "local_image_path": "logos_archives/February_14,_2014_Valentine\u0027s_Day.png"
+    "event": "Valentine's Day",
+    "only_white_bg": false,
+    "local_image_path": "logos_archives/February_14,_2014_Valentine's_Day.png"
   },
   {
     "date": "January 19, 2014",
-    "event": "Edgar Allan Poe\u0027s 205th Birthday",
-    "local_image_path": "logos_archives/January_19,_2014_Edgar_Allan_Poe\u0027s_205th_Birthday.png"
+    "event": "Edgar Allan Poe's 205th Birthday",
+    "only_white_bg": false,
+    "local_image_path": "logos_archives/January_19,_2014_Edgar_Allan_Poe's_205th_Birthday.png"
   },
   {
     "date": "January 13, 2014",
     "event": "National Rubber Ducky Day",
+    "only_white_bg": false,
     "local_image_path": "logos_archives/January_13,_2014_National_Rubber_Ducky_Day.png"
   },
   {
     "date": "January 6, 2014",
-    "event": "Sherlock Holmes\u0027 160th Birthday",
-    "local_image_path": "logos_archives/January_6,_2014_Sherlock_Holmes\u0027_160th_Birthday.png"
+    "event": "Sherlock Holmes's 160th Birthday",
+    "only_white_bg": false,
+    "local_image_path": "logos_archives/January_6,_2014_Sherlock_Holmes's_160th_Birthday.png"
   },
   {
-    "date": "December 31, 2013 - January 1, 2014",
-    "event": "New Year\u0027s Eve and New Year\u0027s Day (noteworthy moments from 2013)",
-    "local_image_path": "logos_archives/December_31,_2013_-_January_1,_2014_New_Year\u0027s_Eve_and_New_Year\u0027s_Day_(noteworthy_moments_from_2013).png"
+    "date": "December 31, 2013 and January 1, 2014",
+    "event": "New Year's Eve and New Year's Day (noteworthy moments from 2013)",
+    "only_white_bg": false,
+    "local_image_path": "logos_archives/December_31,_2013_and_January_1,_2014_New_Year's_Eve_and_New_Year's_Day_(noteworthy_moments_from_2013).png"
   },
   {
     "date": "December 5, 2013",
-    "event": "Nelson Mandela\u0027s passing",
-    "local_image_path": "logos_archives/December_5,_2013_Nelson_Mandela\u0027s_passing.png"
+    "event": "Nelson Mandela's passing",
+    "only_white_bg": false,
+    "local_image_path": "logos_archives/December_5,_2013_Nelson_Mandela's_passing.png"
   },
   {
     "date": "November 23, 2013",
-    "event": "Doctor Who\u0027s 50th Anniversary",
-    "local_image_path": "logos_archives/November_23,_2013_Doctor_Who\u0027s_50th_Anniversary.png"
+    "event": "Doctor Who's 50th Anniversary",
+    "only_white_bg": false,
+    "local_image_path": "logos_archives/November_23,_2013_Doctor_Who's_50th_Anniversary.png"
   },
   {
     "date": "November 7, 2013",
-    "event": "Marie Curie\u0027s 146th Birthday",
-    "local_image_path": "logos_archives/November_7,_2013_Marie_Curie\u0027s_146th_Birthday.png"
+    "event": "Marie Curie's 146th Birthday",
+    "only_white_bg": false,
+    "local_image_path": "logos_archives/November_7,_2013_Marie_Curie's_146th_Birthday.png"
   },
   {
     "date": "October 31, 2013",
     "event": "Halloween",
+    "only_white_bg": false,
     "local_image_path": "logos_archives/October_31,_2013_Halloween.png"
   },
   {
     "date": "October 5, 2013",
-    "event": "Robert Goddard\u0027s 131st Birthday",
-    "local_image_path": "logos_archives/October_5,_2013_Robert_Goddard\u0027s_131st_Birthday.png"
+    "event": "Robert Goddard's 131st Birthday",
+    "only_white_bg": false,
+    "local_image_path": "logos_archives/October_5,_2013_Robert_Goddard's_131st_Birthday.png"
   },
   {
     "date": "September 24, 2013",
-    "event": "Jim Henson\u0027s 78th Birthday",
-    "local_image_path": "logos_archives/September_24,_2013_Jim_Henson\u0027s_78th_Birthday.png"
+    "event": "Jim Henson's 78th Birthday",
+    "only_white_bg": false,
+    "local_image_path": "logos_archives/September_24,_2013_Jim_Henson's_78th_Birthday.png"
   },
   {
     "date": "September 20, 2013",
-    "event": "Hiroshi Yamauchi\u0027s passing",
-    "local_image_path": "logos_archives/September_20,_2013_Hiroshi_Yamauchi\u0027s_passing.png"
+    "event": "Hiroshi Yamauchi's passing",
+    "only_white_bg": false,
+    "local_image_path": "logos_archives/September_20,_2013_Hiroshi_Yamauchi's_passing.png"
   },
   {
     "date": "September 15, 2013",
     "event": "Voyager becomes the first human-made object to leave the solar system",
+    "only_white_bg": false,
     "local_image_path": "logos_archives/September_15,_2013_Voyager_becomes_the_first_human-made_object_to_leave_the_solar_system.png"
   },
   {
     "date": "August 25, 2013",
-    "event": "Sean Connery\u0027s 83rd Birthday",
-    "local_image_path": "logos_archives/August_25,_2013_Sean_Connery\u0027s_83rd_Birthday.png"
+    "event": "Sean Connery's 83rd Birthday",
+    "only_white_bg": false,
+    "local_image_path": "logos_archives/August_25,_2013_Sean_Connery's_83rd_Birthday.png"
   },
   {
     "date": "August 6, 2013",
-    "event": "Andy Warhol\u0027s 85th Birthday",
-    "local_image_path": "logos_archives/August_6,_2013_Andy_Warhol\u0027s_85th_Birthday.png"
+    "event": "Andy Warhol's 85th Birthday",
+    "only_white_bg": false,
+    "local_image_path": "logos_archives/August_6,_2013_Andy_Warhol's_85th_Birthday.png"
   },
   {
     "date": "July 10, 2013",
-    "event": "Mel Blanc\u0027s passing (24th anniversary)",
-    "local_image_path": "logos_archives/July_10,_2013_Mel_Blanc\u0027s_passing_(24th_anniversary).png"
+    "event": "Mel Blanc's passing (24th anniversary)",
+    "only_white_bg": false,
+    "local_image_path": "logos_archives/July_10,_2013_Mel_Blanc's_passing_(24th_anniversary).png"
   },
   {
     "date": "July 8, 2013",
-    "event": "Beck\u0027s 43rd Birthday",
-    "local_image_path": "logos_archives/July_8,_2013_Beck\u0027s_43rd_Birthday.png"
+    "event": "Beck's 43rd Birthday",
+    "only_white_bg": false,
+    "local_image_path": "logos_archives/July_8,_2013_Beck's_43rd_Birthday.png"
   },
   {
     "date": "July 5, 2013",
-    "event": "Douglas Engelbart\u0027s passing",
-    "local_image_path": "logos_archives/July_5,_2013_Douglas_Engelbart\u0027s_passing.png"
+    "event": "Douglas Engelbart's passing",
+    "only_white_bg": false,
+    "local_image_path": "logos_archives/July_5,_2013_Douglas_Engelbart's_passing.png"
   },
   {
     "date": "June 25, 2013",
-    "event": "George Orwell\u0027s 110th Birthday",
-    "local_image_path": "logos_archives/June_25,_2013_George_Orwell\u0027s_110th_Birthday.png"
+    "event": "George Orwell's 110th Birthday",
+    "only_white_bg": false,
+    "local_image_path": "logos_archives/June_25,_2013_George_Orwell's_110th_Birthday.png"
   },
   {
     "date": "June 19, 2013 and selected days onwards",
     "event": "In support of the StopWatching.Us campaign",
+    "only_white_bg": false,
     "local_image_path": "logos_archives/June_19,_2013_and_selected_days_onwards_In_support_of_the_StopWatching.Us_campaign.png"
   },
   {
     "date": "June 5, 2013",
-    "event": "Adam Smith\u0027s 110th Birthday",
-    "local_image_path": "logos_archives/June_5,_2013_Adam_Smith\u0027s_110th_Birthday.png"
+    "event": "Adam Smith's 110th Birthday",
+    "only_white_bg": false,
+    "local_image_path": "logos_archives/June_5,_2013_Adam_Smith's_110th_Birthday.png"
+  },
+  {
+    "date": "May 7, 2013",
+    "event": "Johannes Brahms's 180th Birthday",
+    "only_white_bg": false,
+    "local_image_path": "logos_archives/May_7,_2013_Johannes_Brahms's_180th_Birthday.png"
+  },
+  {
+    "date": "April 25, 2013",
+    "event": "DNA Day",
+    "only_white_bg": false,
+    "local_image_path": "logos_archives/April_25,_2013_DNA_Day.png"
+  },
+  {
+    "date": "April 14, 2013 and March 19, 2013",
+    "event": "Stop CISPA",
+    "only_white_bg": false,
+    "local_image_path": "logos_archives/April_14,_2013_and_March_19,_2013_Stop_CISPA.png"
+  },
+  {
+    "date": "March 14, 2013",
+    "event": "Pi Day",
+    "only_white_bg": false,
+    "local_image_path": "logos_archives/March_14,_2013_Pi_Day.png"
+  },
+  {
+    "date": "February 25, 2013",
+    "event": "Enrico Caruso's 140th Birthday",
+    "only_white_bg": false,
+    "local_image_path": "logos_archives/February_25,_2013_Enrico_Caruso's_140th_Birthday.png"
+  },
+  {
+    "date": "February 19, 2013",
+    "event": "Nicolaus Copernicus's 540th Birthday",
+    "only_white_bg": false,
+    "local_image_path": "logos_archives/February_19,_2013_Nicolaus_Copernicus's_540th_Birthday.png"
+  },
+  {
+    "date": "February 14, 2013",
+    "event": "Valentine's Day",
+    "only_white_bg": false,
+    "local_image_path": "logos_archives/February_14,_2013_Valentine's_Day.png"
+  },
+  {
+    "date": "January 4, 2013",
+    "event": "Issac Newton's 370th Birthday",
+    "only_white_bg": false,
+    "local_image_path": "logos_archives/January_4,_2013_Issac_Newton's_370th_Birthday.png"
+  },
+  {
+    "date": "January 1, 2013",
+    "event": "New Year's Day",
+    "only_white_bg": false,
+    "local_image_path": "logos_archives/January_1,_2013_New_Year's_Day.png"
+  },
+  {
+    "date": "December 27, 2012",
+    "event": "190th birthday of Louis Pasteur",
+    "only_white_bg": false,
+    "local_image_path": "logos_archives/December_27,_2012_190th_birthday_of_Louis_Pasteur.png"
+  },
+  {
+    "date": "December 21, 2012",
+    "event": "End of the world",
+    "only_white_bg": false,
+    "local_image_path": "logos_archives/December_21,_2012_End_of_the_world.png"
+  },
+  {
+    "date": "December 18, 2012",
+    "event": "25th anniversary of Perl",
+    "only_white_bg": false,
+    "local_image_path": "logos_archives/December_18,_2012_25th_anniversary_of_Perl.png"
+  },
+  {
+    "date": "December 1, 2012",
+    "event": "World AIDS Day",
+    "only_white_bg": false,
+    "local_image_path": "logos_archives/December_1,_2012_World_AIDS_Day.png"
+  },
+  {
+    "date": "November 28, 2012",
+    "event": "In support of updating U.S. privacy laws",
+    "only_white_bg": true,
+    "local_image_path": "logos_archives/November_28,_2012_In_support_of_updating_U.S._privacy_laws.png"
+  },
+  {
+    "date": "November 26, 2012",
+    "event": "Charles Schulz's 90th birthday",
+    "only_white_bg": true,
+    "local_image_path": "logos_archives/November_26,_2012_Charles_Schulz's_90th_birthday.png"
+  },
+  {
+    "date": "October 31, 2012",
+    "event": "Halloween",
+    "only_white_bg": false,
+    "local_image_path": "logos_archives/October_31,_2012_Halloween.png"
+  },
+  {
+    "date": "October 27, 2012",
+    "event": "Niccolò Paganini's 230th birthday",
+    "only_white_bg": false,
+    "local_image_path": "logos_archives/October_27,_2012_Niccolò_Paganini's_230th_birthday.png"
+  },
+  {
+    "date": "September 25, 2012",
+    "event": "International Talk Like a Pirate Day",
+    "only_white_bg": false,
+    "local_image_path": "logos_archives/September_25,_2012_International_Talk_Like_a_Pirate_Day.png"
+  },
+  {
+    "date": "August 26, 2012",
+    "event": "Neil Armstrong's passing",
+    "only_white_bg": false,
+    "local_image_path": "logos_archives/August_26,_2012_Neil_Armstrong's_passing.png"
+  },
+  {
+    "date": "August 3, 2012",
+    "event": "National Watermelon Day (United States)",
+    "only_white_bg": false,
+    "local_image_path": "logos_archives/August_3,_2012_National_Watermelon_Day_(United_States).png"
+  },
+  {
+    "date": "July 26, 2012",
+    "event": "Blake Edwards's 90th birthday",
+    "only_white_bg": false,
+    "local_image_path": "logos_archives/July_26,_2012_Blake_Edwards's_90th_birthday.png"
+  },
+  {
+    "date": "July 20, 2012",
+    "event": "Gregor Mendel's 190th birthday",
+    "only_white_bg": false,
+    "local_image_path": "logos_archives/July_20,_2012_Gregor_Mendel's_190th_birthday.png"
+  },
+  {
+    "date": "July 10, 2012",
+    "event": "Nikola Tesla's 156th birthday",
+    "only_white_bg": false,
+    "local_image_path": "logos_archives/July_10,_2012_Nikola_Tesla's_156th_birthday.png"
+  },
+  {
+    "date": "June 23, 2012",
+    "event": "Alan Turing's 100th birthday",
+    "only_white_bg": false,
+    "local_image_path": "logos_archives/June_23,_2012_Alan_Turing's_100th_birthday.png"
+  },
+  {
+    "date": "June 7, 2012",
+    "event": "Ray Bradbury's passing",
+    "only_white_bg": false,
+    "local_image_path": "logos_archives/June_7,_2012_Ray_Bradbury's_passing.png"
+  },
+  {
+    "date": "May 27, 2012",
+    "event": "Ibn Khaldun's 680th birthday",
+    "only_white_bg": false,
+    "local_image_path": "logos_archives/May_27,_2012_Ibn_Khaldun's_680th_birthday.png"
+  },
+  {
+    "date": "May 20, 2012",
+    "event": "Frédéric Passy's 190th birthday",
+    "only_white_bg": false,
+    "local_image_path": "logos_archives/May_20,_2012_Frédéric_Passy's_190th_birthday.png"
+  },
+  {
+    "date": "May 18, 2012",
+    "event": "Bertrand Russell's 140th birthday",
+    "only_white_bg": false,
+    "local_image_path": "logos_archives/May_18,_2012_Bertrand_Russell's_140th_birthday.png"
+  },
+  {
+    "date": "May 17, 2012",
+    "event": "1337 Unix time",
+    "only_white_bg": false,
+    "local_image_path": "logos_archives/May_17,_2012_1337_Unix_time.png"
+  },
+  {
+    "date": "May 5, 2012",
+    "event": "Cinco de Mayo",
+    "only_white_bg": false,
+    "local_image_path": "logos_archives/May_5,_2012_Cinco_de_Mayo.png"
+  },
+  {
+    "date": "May 4, 2012",
+    "event": "Adam \"MCA\" Yauch's passing",
+    "only_white_bg": false,
+    "local_image_path": "logos_archives/May_4,_2012_Adam__MCA__Yauch's_passing.png"
+  },
+  {
+    "date": "May 3, 2012",
+    "event": "George Paget Thomson's 120th birthday",
+    "only_white_bg": false,
+    "local_image_path": "logos_archives/May_3,_2012_George_Paget_Thomson's_120th_birthday.png"
   },
   {
     "date": "April 15, 2012",
-    "event": "Leonardo da Vinci\u0027s 560th birthday",
-    "local_image_path": "logos_archives/April_15,_2012_Leonardo_da_Vinci\u0027s_560th_birthday.png"
+    "event": "Leonardo da Vinci's 560th birthday",
+    "only_white_bg": false,
+    "local_image_path": "logos_archives/April_15,_2012_Leonardo_da_Vinci's_560th_birthday.png"
   },
   {
     "date": "April 12, 2012",
-    "event": "GitHub\u0027s 4th birthday",
-    "local_image_path": "logos_archives/April_12,_2012_GitHub\u0027s_4th_birthday.png"
+    "event": "GitHub's 4th birthday",
+    "only_white_bg": false,
+    "local_image_path": "logos_archives/April_12,_2012_GitHub's_4th_birthday.png"
   },
   {
     "date": "March 31, 2012",
-    "event": "Joseph Haydn\u0027s 280th birthday",
-    "local_image_path": "logos_archives/March_31,_2012_Joseph_Haydn\u0027s_280th_birthday.png"
+    "event": "Joseph Haydn's 280th birthday",
+    "only_white_bg": false,
+    "local_image_path": "logos_archives/March_31,_2012_Joseph_Haydn's_280th_birthday.png"
   },
   {
     "date": "March 11, 2012",
-    "event": "Jean \"Moebius\" Giraud\u0027s passing",
-    "local_image_path": "logos_archives/March_11,_2012_Jean__Moebius__Giraud\u0027s_passing.png"
+    "event": "Jean \"Mœbius\" Giraud's passing",
+    "only_white_bg": false,
+    "local_image_path": "logos_archives/March_11,_2012_Jean__Mœbius__Giraud's_passing.png"
   },
   {
     "date": "March 7, 2012",
-    "event": "John Herschel\u0027s 220th birthday",
-    "local_image_path": "logos_archives/March_7,_2012_John_Herschel\u0027s_220th_birthday.png"
+    "event": "John Herschel's 220th birthday",
+    "only_white_bg": false,
+    "local_image_path": "logos_archives/March_7,_2012_John_Herschel's_220th_birthday.png"
   },
   {
     "date": "February 29, 2012",
-    "event": "DuckDuckGo\u0027s first exact birthday",
-    "local_image_path": "logos_archives/February_29,_2012_DuckDuckGo\u0027s_first_exact_birthday.png"
+    "event": "DuckDuckGo's first exact birthday",
+    "only_white_bg": false,
+    "local_image_path": "logos_archives/February_29,_2012_DuckDuckGo's_first_exact_birthday.png"
   },
   {
     "date": "February 26, 2012",
-    "event": "Johnny Cash\u0027s 80th birthday",
-    "local_image_path": "logos_archives/February_26,_2012_Johnny_Cash\u0027s_80th_birthday.png"
+    "event": "Johnny Cash's 80th birthday",
+    "only_white_bg": false,
+    "local_image_path": "logos_archives/February_26,_2012_Johnny_Cash's_80th_birthday.png"
   },
   {
     "date": "February 14, 2012",
-    "event": "Valentine\u0027s Day",
-    "local_image_path": "logos_archives/February_14,_2012_Valentine\u0027s_Day.png"
+    "event": "Valentine's Day",
+    "only_white_bg": false,
+    "local_image_path": "logos_archives/February_14,_2012_Valentine's_Day.png"
   },
   {
     "date": "February 4, 2012",
-    "event": "Charles Lindbergh\u0027s 110th birthday",
-    "local_image_path": "logos_archives/February_4,_2012_Charles_Lindbergh\u0027s_110th_birthday.png"
+    "event": "Charles Lindbergh's 110th birthday",
+    "only_white_bg": false,
+    "local_image_path": "logos_archives/February_4,_2012_Charles_Lindbergh's_110th_birthday.png"
   },
   {
-    "date": "January 28-29, 2012",
+    "date": "January 28, 2012 and January 29, 2012",
     "event": "The weekend of Data Privacy Day",
-    "local_image_path": "logos_archives/January_28-29,_2012_The_weekend_of_Data_Privacy_Day.png"
+    "only_white_bg": false,
+    "local_image_path": "logos_archives/January_28,_2012_and_January_29,_2012_The_weekend_of_Data_Privacy_Day.png"
   },
   {
     "date": "January 23, 2012",
-    "event": "Ã‰douard Manet\u0027s 180th birthday",
-    "local_image_path": "logos_archives/January_23,_2012_Ã‰douard_Manet\u0027s_180th_birthday.png"
+    "event": "Édouard Manet's 180th birthday",
+    "only_white_bg": false,
+    "local_image_path": "logos_archives/January_23,_2012_Édouard_Manet's_180th_birthday.png"
   },
   {
     "date": "January 18, 2012",
     "event": "Day of protest against SOPA and PIPA",
+    "only_white_bg": false,
     "local_image_path": "logos_archives/January_18,_2012_Day_of_protest_against_SOPA_and_PIPA.png"
   },
   {
     "date": "January 15, 2012",
-    "event": "Jean-Baptiste \"MoliÃ¨re\" Poquelin\u0027s 390th birthday",
-    "local_image_path": "logos_archives/January_15,_2012_Jean-Baptiste__MoliÃ¨re__Poquelin\u0027s_390th_birthday.png"
+    "event": "Jean-Baptiste \"Molière\" Poquelin's 390th birthday",
+    "only_white_bg": false,
+    "local_image_path": "logos_archives/January_15,_2012_Jean-Baptiste__Molière__Poquelin's_390th_birthday.png"
   },
   {
     "date": "December 31, 2011",
-    "event": "New Year\u0027s Eve",
-    "local_image_path": "logos_archives/December_31,_2011_New_Year\u0027s_Eve.png"
+    "event": "New Year's Eve",
+    "only_white_bg": true,
+    "local_image_path": "logos_archives/December_31,_2011_New_Year's_Eve.png"
   },
   {
     "date": "December 10, 2011",
     "event": "Human Rights Day",
+    "only_white_bg": true,
     "local_image_path": "logos_archives/December_10,_2011_Human_Rights_Day.png"
   },
   {
     "date": "November 18, 2011",
     "event": "Official release of Minecraft",
+    "only_white_bg": true,
     "local_image_path": "logos_archives/November_18,_2011_Official_release_of_Minecraft.png"
   },
   {
     "date": "November 16, 2011",
     "event": "American Censorship Day",
+    "only_white_bg": true,
     "local_image_path": "logos_archives/November_16,_2011_American_Censorship_Day.png"
   },
   {
     "date": "October 31, 2011",
     "event": "Halloween",
+    "only_white_bg": true,
     "local_image_path": "logos_archives/October_31,_2011_Halloween.png"
   },
   {
     "date": "October 25, 2011",
-    "event": "Pablo Picasso\u0027s 130th birthday",
-    "local_image_path": "logos_archives/October_25,_2011_Pablo_Picasso\u0027s_130th_birthday.png"
+    "event": "Pablo Picasso's 130th birthday",
+    "only_white_bg": true,
+    "local_image_path": "logos_archives/October_25,_2011_Pablo_Picasso's_130th_birthday.png"
   },
   {
     "date": "October 24, 2011",
-    "event": "John McCarthy\u0027s passing",
-    "local_image_path": "logos_archives/October_24,_2011_John_McCarthy\u0027s_passing.png"
+    "event": "John McCarthy's passing",
+    "only_white_bg": true,
+    "local_image_path": "logos_archives/October_24,_2011_John_McCarthy's_passing.png"
   },
   {
     "date": "October 22, 2011",
-    "event": "Franz Liszt\u0027s 200th birthday",
-    "local_image_path": "logos_archives/October_22,_2011_Franz_Liszt\u0027s_200th_birthday.png"
+    "event": "Franz Liszt's 200th birthday",
+    "only_white_bg": true,
+    "local_image_path": "logos_archives/October_22,_2011_Franz_Liszt's_200th_birthday.png"
   },
   {
     "date": "October 5, 2011",
-    "event": "Steve Jobs\u0027 passing",
-    "local_image_path": "logos_archives/October_5,_2011_Steve_Jobs\u0027_passing.png"
+    "event": "Steve Jobs's passing",
+    "only_white_bg": true,
+    "local_image_path": "logos_archives/October_5,_2011_Steve_Jobs's_passing.png"
   },
   {
     "date": "October 3, 2011",
     "event": "German Unity Day",
+    "only_white_bg": true,
     "local_image_path": "logos_archives/October_3,_2011_German_Unity_Day.png"
   },
   {
     "date": "October 2, 2011",
-    "event": "Mohandas Karamchand Gandhi\u0027s 142nd birthday",
-    "local_image_path": "logos_archives/October_2,_2011_Mohandas_Karamchand_Gandhi\u0027s_142nd_birthday.png"
+    "event": "Mohandas Karamchand Gandhi's 142nd birthday",
+    "only_white_bg": true,
+    "local_image_path": "logos_archives/October_2,_2011_Mohandas_Karamchand_Gandhi's_142nd_birthday.png"
   },
   {
     "date": "July 24, 2011",
-    "event": "Amelia Earhart\u0027s 114th birthday",
-    "local_image_path": "logos_archives/July_24,_2011_Amelia_Earhart\u0027s_114th_birthday.png"
+    "event": "Amelia Earhart's 114th birthday",
+    "only_white_bg": true,
+    "local_image_path": "logos_archives/July_24,_2011_Amelia_Earhart's_114th_birthday.png"
   },
   {
     "date": "July 14, 2011",
     "event": "Bastille Day",
+    "only_white_bg": true,
     "local_image_path": "logos_archives/July_14,_2011_Bastille_Day.png"
   },
   {
     "date": "July 10, 2011",
-    "event": "Nikola Tesla\u0027s 155th birthday",
-    "local_image_path": "logos_archives/July_10,_2011_Nikola_Tesla\u0027s_155th_birthday.png"
+    "event": "Nikola Tesla's 155th birthday",
+    "only_white_bg": true,
+    "local_image_path": "logos_archives/July_10,_2011_Nikola_Tesla's_155th_birthday.png"
   },
   {
     "date": "July 4, 2011",
     "event": "Independence Day (United States)",
+    "only_white_bg": true,
     "local_image_path": "logos_archives/July_4,_2011_Independence_Day_(United_States).png"
   },
   {
     "date": "June 21, 2011",
     "event": "Summer Solstice",
+    "only_white_bg": true,
     "local_image_path": "logos_archives/June_21,_2011_Summer_Solstice.png"
   },
   {
     "date": "June 19, 2011",
-    "event": "Father\u0027s Day (United States)",
-    "local_image_path": "logos_archives/June_19,_2011_Father\u0027s_Day_(United_States).png"
+    "event": "Father's Day (United States)",
+    "only_white_bg": true,
+    "local_image_path": "logos_archives/June_19,_2011_Father's_Day_(United_States).png"
   },
   {
     "date": "June 18, 2011",
     "event": "Free RPG Day",
+    "only_white_bg": true,
     "local_image_path": "logos_archives/June_18,_2011_Free_RPG_Day.png"
   },
   {
     "date": "June 15, 2011",
     "event": "Central lunar eclipse",
+    "only_white_bg": true,
     "local_image_path": "logos_archives/June_15,_2011_Central_lunar_eclipse.png"
   },
   {
     "date": "April 12, 2011",
     "event": "50th anniversary of the first human spaceflight",
+    "only_white_bg": true,
     "local_image_path": "logos_archives/April_12,_2011_50th_anniversary_of_the_first_human_spaceflight.png"
   },
   {
     "date": "March 17, 2011",
-    "event": "Saint Patrick\u0027s Day",
-    "local_image_path": "logos_archives/March_17,_2011_Saint_Patrick\u0027s_Day.png"
+    "event": "Saint Patrick's Day",
+    "only_white_bg": true,
+    "local_image_path": "logos_archives/March_17,_2011_Saint_Patrick's_Day.png"
   },
   {
     "date": "March 12, 2011",
     "event": "Request for donations to the Red Cross after the Japanese earthquake",
+    "only_white_bg": true,
     "local_image_path": "logos_archives/March_12,_2011_Request_for_donations_to_the_Red_Cross_after_the_Japanese_earthquake.png"
   },
   {
     "date": "March 8, 2011",
     "event": "Mardi Gras",
+    "only_white_bg": true,
     "local_image_path": "logos_archives/March_8,_2011_Mardi_Gras.png"
   },
   {
-    "date": "February 14, 2011",
-    "event": "Valentine\u0027s Day",
-    "local_image_path": "logos_archives/February_14,_2011_Valentine\u0027s_Day.png"
+    "date": "February 28, 2011",
+    "event": "DuckDuckGo's third observed birthday",
+    "only_white_bg": true,
+    "local_image_path": "logos_archives/February_28,_2011_DuckDuckGo's_third_observed_birthday.png"
   },
   {
-    "date": "February 28, 2011",
-    "event": "DuckDuckGo\u0027s third observed birthday",
-    "local_image_path": "logos_archives/February_28,_2011_DuckDuckGo\u0027s_third_observed_birthday.png"
+    "date": "February 14, 2011",
+    "event": "Valentine's Day",
+    "only_white_bg": true,
+    "local_image_path": "logos_archives/February_14,_2011_Valentine's_Day.png"
   },
   {
     "date": "October 31, 2010",
     "event": "Halloween",
+    "only_white_bg": true,
     "local_image_path": "logos_archives/October_31,_2010_Halloween.png"
   },
   {
     "date": "September 30, 2010",
     "event": "In honor of a DuckDuckGo-influenced logo on Reddit",
+    "only_white_bg": true,
     "local_image_path": "logos_archives/September_30,_2010_In_honor_of_a_DuckDuckGo-influenced_logo_on_Reddit.png"
   }
 ]
