@@ -291,7 +291,7 @@ export default {
 
         if (error) {
           const headers = new Headers()
-          headers.set("Location", "/?returnTo=submit")
+          headers.set("Location", "/#submit")
           headers.set("Set-Cookie", clearOauthStateCookie)
           return new Response(null, { status: 302, headers })
         }
@@ -359,7 +359,7 @@ export default {
         })
 
         const headers = new Headers()
-        headers.set("Location", "/?returnTo=submit")
+        headers.set("Location", "/#submit")
         headers.append("Set-Cookie", setTokenCookie)
         headers.append("Set-Cookie", clearOauthStateCookie)
 

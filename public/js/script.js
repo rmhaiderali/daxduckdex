@@ -3,7 +3,6 @@ const API_BASE = ""
 
 class DaxDuckDex {
   constructor() {
-    this.upstreamVersion = "3.0.6"
     this.version = "3.0.6.1"
     this.allCharacters = []
     this.filteredCharacters = []
@@ -57,6 +56,7 @@ class DaxDuckDex {
     this.loadCharacters()
     this.loadArchives()
     // this.startAutoRefresh()
+    this.setupHashHandler()
   }
 
   cacheDOM() {
@@ -140,6 +140,40 @@ class DaxDuckDex {
         this.openCharacterDetails(name, url)
       }
     })
+  }
+
+  setupHashHandler() {
+    function openSection(section) {
+      const activeSection = document
+        .querySelector(".nav-link.active")
+        .getAttribute("data-section")
+
+      if (activeSection === section) return
+
+      const selector = 'a[data-section="' + section + '"]'
+      const sectionLink = document.querySelector(selector)
+      if (sectionLink) sectionLink.click()
+    }
+
+    function removeHash() {
+      const url = window.location.pathname + window.location.search
+      window.history.replaceState(null, "", url)
+    }
+
+    function handleHashChange() {
+      const hash = window.location.hash.slice(1)
+
+      if (["submit", "archives", "about"].includes(hash)) {
+        openSection(hash)
+        return
+      }
+
+      if (hash) removeHash()
+      openSection("dex")
+    }
+
+    handleHashChange()
+    window.addEventListener("hashchange", handleHashChange)
   }
 
   initIntersectionObserver() {
@@ -306,7 +340,7 @@ class DaxDuckDex {
   }
 
   handleNavigation(e) {
-    e.preventDefault()
+    // e.preventDefault()
 
     const clickedLink = e.currentTarget
     const section = clickedLink.dataset.section
@@ -929,9 +963,7 @@ class DaxDuckDex {
     try {
       this.dom.archivesLoading.style.display = "block"
 
-      const response = await fetch(
-        `./holiday_logos-${this.upstreamVersion}.json`,
-      )
+      const response = await fetch("./holiday_logos.json")
       if (!response.ok) throw new Error("Error loading archives")
 
       this.allArchives = await response.json()
@@ -1183,7 +1215,7 @@ class RedditSubmissionManager {
   init() {
     this.cacheDOM()
     this.bindEvents()
-    this.handleAuthReturn()
+    // this.handleAuthReturn()
     this.checkAuthStatus()
     this.daxDuckDexInstance = window.daxDuckDex
   }
@@ -1191,22 +1223,22 @@ class RedditSubmissionManager {
   handleAuthReturn() {
     const urlParams = new URLSearchParams(window.location.search)
     const returnTo = urlParams.get("returnTo")
-    // const isAuthReturn =
-    //   urlParams.has("code") ||
-    //   urlParams.has("state") ||
-    //   window.location.hash === "#_"
+    const isAuthReturn =
+      urlParams.has("code") ||
+      urlParams.has("state") ||
+      window.location.hash === "#_"
 
-    // if (isAuthReturn) {
-    const cleanUrl = window.location.pathname
-    window.history.replaceState(null, "", cleanUrl)
+    if (isAuthReturn) {
+      const cleanUrl = window.location.pathname
+      window.history.replaceState(null, "", cleanUrl)
 
-    if (returnTo === "submit") {
-      setTimeout(() => {
-        const submitLink = document.querySelector('a[data-section="submit"]')
-        if (submitLink) submitLink.click()
-      }, 100)
+      if (returnTo === "submit") {
+        setTimeout(() => {
+          const submitLink = document.querySelector('a[data-section="submit"]')
+          if (submitLink) submitLink.click()
+        }, 100)
+      }
     }
-    // }
   }
 
   async checkAuthStatus() {
