@@ -2,595 +2,849 @@
   {
     "date": "June 5, 2014",
     "event": "Reset the Net",
-    "only_white_bg": false,
-    "local_image_path": "logos_archives/June_5,_2014_Reset_the_Net.png"
+    "forum_image_url": "https://duck.co/media/h/e/help/f/b/fb5a7e58b23313e8c852b2f9ec6a2f6a.png",
+    "orignal_image_url": "https://duckduckgo.com/assets/logos/resetthenet/logo_homepage.normal.png",
+    "local_image_path": "logos_archives/June_5,_2014_Reset_the_Net.png",
+    "only_white_bg": false
   },
   {
     "date": "April 28, 2014",
     "event": "Pocoyo",
-    "only_white_bg": false,
-    "local_image_path": "logos_archives/April_28,_2014_Pocoyo.png"
+    "forum_image_url": "https://duck.co/media/h/e/help/7/d/7d034e37b679aa44dc50520bbea23605.png",
+    "orignal_image_url": "https://duckduckgo.com/assets/logos/pocoyo/logo_homepage.normal.png",
+    "local_image_path": "logos_archives/April_28,_2014_Pocoyo.png",
+    "only_white_bg": false
   },
   {
     "date": "April 12, 2014",
     "event": "Yuri's Night",
-    "only_white_bg": false,
-    "local_image_path": "logos_archives/April_12,_2014_Yuri's_Night.png"
+    "forum_image_url": "https://duck.co/media/h/e/help/7/b/7b60fb99da2db95ca60811b1a7aea79b.png",
+    "orignal_image_url": "https://duckduckgo.com/assets/logos/yuris_night/logo_homepage.normal.png",
+    "local_image_path": "logos_archives/April_12,_2014_Yuri's_Night.png",
+    "only_white_bg": false
   },
   {
     "date": "April 2, 2014",
     "event": "46th anniversary of 2001: A Space Odyssey",
-    "only_white_bg": true,
-    "local_image_path": "logos_archives/April_2,_2014_46th_anniversary_of_2001__A_Space_Odyssey.png"
+    "forum_image_url": "https://duck.co/media/c/7/c74b4ee24bf745788d8892b98a953df5/5/a/5a231202e8415d3940ce09fa560a7292.png",
+    "orignal_image_url": "https://duckduckgo.com/assets/logos/2001/logo_homepage.normal.png",
+    "local_image_path": "logos_archives/April_2,_2014_46th_anniversary_of_2001__A_Space_Odyssey.png",
+    "only_white_bg": false
   },
   {
     "date": "March 31, 2014",
     "event": "15th anniversary of The Matrix's release",
-    "only_white_bg": false,
-    "local_image_path": "logos_archives/March_31,_2014_15th_anniversary_of_The_Matrix's_release.png"
+    "forum_image_url": "https://duck.co/media/h/e/help/2/2/2291e0a7248ef66e60686f161361f03d.png",
+    "orignal_image_url": "https://duckduckgo.com/assets/logos/matrix/logo_homepage.normal.png",
+    "local_image_path": "logos_archives/March_31,_2014_15th_anniversary_of_The_Matrix's_release.png",
+    "only_white_bg": false
   },
   {
     "date": "March 8, 2014",
     "event": "International Women's Day",
-    "only_white_bg": false,
-    "local_image_path": "logos_archives/March_8,_2014_International_Women's_Day.png"
+    "forum_image_url": "https://duck.co/media/h/e/help/d/0/d0d2f6cdf2d15d5e7362779f2d49f589.png",
+    "orignal_image_url": "https://duckduckgo.com/assets/logos/intl_womens_day/logo_homepage.normal.png",
+    "local_image_path": "logos_archives/March_8,_2014_International_Women's_Day.png",
+    "only_white_bg": false
   },
   {
     "date": "February 14, 2014",
     "event": "Valentine's Day",
-    "only_white_bg": false,
-    "local_image_path": "logos_archives/February_14,_2014_Valentine's_Day.png"
+    "forum_image_url": "https://duck.co/media/h/e/help/c/a/ca988f770c9286b5c8980ca682b06829.png",
+    "orignal_image_url": "https://duckduckgo.com/assets/logos/valentines_2014/logo_homepage.normal.png",
+    "local_image_path": "logos_archives/February_14,_2014_Valentine's_Day.png",
+    "only_white_bg": false
+  },
+  {
+    "date": "February 8, 2014",
+    "event": "Jules Verne's 186th birthday",
+    "forum_image_url": null,
+    "orignal_image_url": "https://duckduckgo.com/assets/logos/jules_verne/logo_homepage.normal.png",
+    "local_image_path": "logos_archives/February_8,_2014_Jules_Verne's_186th_birthday.png",
+    "only_white_bg": false
   },
   {
     "date": "January 19, 2014",
     "event": "Edgar Allan Poe's 205th Birthday",
-    "only_white_bg": false,
-    "local_image_path": "logos_archives/January_19,_2014_Edgar_Allan_Poe's_205th_Birthday.png"
+    "forum_image_url": "https://duck.co/media/h/e/help/a/8/a85cefa3fcb88809cc8b43b0da7b4e86.png",
+    "orignal_image_url": "https://duckduckgo.com/assets/logos/edgar_allan_poe/logo_homepage.normal.png",
+    "local_image_path": "logos_archives/January_19,_2014_Edgar_Allan_Poe's_205th_Birthday.png",
+    "only_white_bg": false
+  },
+  {
+    "date": "January 18, 2014",
+    "event": "A. A. Milne's 132nd birthday",
+    "forum_image_url": null,
+    "orignal_image_url": "https://duckduckgo.com/assets/logos/a_a_milne/logo_homepage.normal.png",
+    "local_image_path": "logos_archives/January_18,_2014_A._A._Milne's_132nd_birthday.png",
+    "only_white_bg": false
   },
   {
     "date": "January 13, 2014",
     "event": "National Rubber Ducky Day",
-    "only_white_bg": false,
-    "local_image_path": "logos_archives/January_13,_2014_National_Rubber_Ducky_Day.png"
+    "forum_image_url": "https://duck.co/media/h/e/help/8/2/8264a83d968d43e1cc88666e029b83b4.png",
+    "orignal_image_url": "https://duckduckgo.com/assets/logos/rubber_ducky_day/logo_homepage.normal.png",
+    "local_image_path": "logos_archives/January_13,_2014_National_Rubber_Ducky_Day.png",
+    "only_white_bg": false
   },
   {
     "date": "January 6, 2014",
     "event": "Sherlock Holmes's 160th Birthday",
-    "only_white_bg": false,
-    "local_image_path": "logos_archives/January_6,_2014_Sherlock_Holmes's_160th_Birthday.png"
+    "forum_image_url": "https://duck.co/media/h/e/help/5/8/58de8a5ce5b7cafa55e358a1c7080896.png",
+    "orignal_image_url": "https://duckduckgo.com/assets/logos/sherlock_holmes/logo_homepage.normal.png",
+    "local_image_path": "logos_archives/January_6,_2014_Sherlock_Holmes's_160th_Birthday.png",
+    "only_white_bg": false
   },
   {
     "date": "December 31, 2013 and January 1, 2014",
     "event": "New Year's Eve and New Year's Day (noteworthy moments from 2013)",
-    "only_white_bg": false,
-    "local_image_path": "logos_archives/December_31,_2013_and_January_1,_2014_New_Year's_Eve_and_New_Year's_Day_(noteworthy_moments_from_2013).png"
+    "forum_image_url": "https://duck.co/media/h/e/help/6/8/6849a339f0dbd47fb3a75ab8f6e2a77d.png",
+    "orignal_image_url": "https://duckduckgo.com/assets/logos/2014/logo_homepage.normal.png",
+    "local_image_path": "logos_archives/December_31,_2013_and_January_1,_2014_New_Year's_Eve_and_New_Year's_Day_(noteworthy_moments_from_2013).png",
+    "only_white_bg": false
   },
   {
     "date": "December 5, 2013",
     "event": "Nelson Mandela's passing",
-    "only_white_bg": false,
-    "local_image_path": "logos_archives/December_5,_2013_Nelson_Mandela's_passing.png"
+    "forum_image_url": "https://duck.co/media/h/e/help/c/e/ce06e753e600ae4cd8b0b9f050a72dce.png",
+    "orignal_image_url": "https://duckduckgo.com/assets/logos/nelson_mandela/logo_homepage.normal.png",
+    "local_image_path": "logos_archives/December_5,_2013_Nelson_Mandela's_passing.png",
+    "only_white_bg": false
   },
   {
     "date": "November 23, 2013",
     "event": "Doctor Who's 50th Anniversary",
-    "only_white_bg": false,
-    "local_image_path": "logos_archives/November_23,_2013_Doctor_Who's_50th_Anniversary.png"
+    "forum_image_url": "https://duck.co/media/h/e/help/6/c/6cf089a6a2e3662e1180a6fe6c092c15.png",
+    "orignal_image_url": "https://duckduckgo.com/assets/logos/dr_who/logo_homepage.normal.png",
+    "local_image_path": "logos_archives/November_23,_2013_Doctor_Who's_50th_Anniversary.png",
+    "only_white_bg": false
   },
   {
     "date": "November 7, 2013",
     "event": "Marie Curie's 146th Birthday",
-    "only_white_bg": false,
-    "local_image_path": "logos_archives/November_7,_2013_Marie_Curie's_146th_Birthday.png"
+    "forum_image_url": "https://duck.co/media/h/e/help/1/e/1e73d6f647db37011aaf28866bb5c85f.png",
+    "orignal_image_url": "https://duckduckgo.com/assets/logos/marie_curie/logo_homepage.normal.png",
+    "local_image_path": "logos_archives/November_7,_2013_Marie_Curie's_146th_Birthday.png",
+    "only_white_bg": false
   },
   {
     "date": "October 31, 2013",
     "event": "Halloween",
-    "only_white_bg": false,
-    "local_image_path": "logos_archives/October_31,_2013_Halloween.png"
+    "forum_image_url": "https://duck.co/media/h/e/help/d/8/d89fcdf834c8238d02c8cf8b617c0693.png",
+    "orignal_image_url": "https://duckduckgo.com/assets/logos/witch/logo_homepage.normal.png",
+    "local_image_path": "logos_archives/October_31,_2013_Halloween.png",
+    "only_white_bg": false
+  },
+  {
+    "date": "October 30, 2013",
+    "event": "398th anniversary of Cervantes's dedication of Don Quixote Part II",
+    "forum_image_url": null,
+    "orignal_image_url": "https://duckduckgo.com/assets/logos/miguel_de_cervantes/logo_homepage.normal.png",
+    "local_image_path": "logos_archives/October_30,_2013_398th_anniversary_of_Cervantes's_dedication_of_Don_Quixote_Part_II.png",
+    "only_white_bg": false
   },
   {
     "date": "October 5, 2013",
     "event": "Robert Goddard's 131st Birthday",
-    "only_white_bg": false,
-    "local_image_path": "logos_archives/October_5,_2013_Robert_Goddard's_131st_Birthday.png"
+    "forum_image_url": "https://duck.co/media/h/e/help/a/4/a4a2843eaff301561b0bf9e3e2c4e9f5.png",
+    "orignal_image_url": "https://duckduckgo.com/assets/logos/robert_goddard/logo_homepage.normal.png",
+    "local_image_path": "logos_archives/October_5,_2013_Robert_Goddard's_131st_Birthday.png",
+    "only_white_bg": false
   },
   {
     "date": "September 24, 2013",
     "event": "Jim Henson's 78th Birthday",
-    "only_white_bg": false,
-    "local_image_path": "logos_archives/September_24,_2013_Jim_Henson's_78th_Birthday.png"
+    "forum_image_url": "https://duck.co/media/h/e/help/b/1/b1c088ddac1f688aa544be1f9248059d.png",
+    "orignal_image_url": "https://duckduckgo.com/assets/logos/jim_henson/logo_homepage.normal.png",
+    "local_image_path": "logos_archives/September_24,_2013_Jim_Henson's_78th_Birthday.png",
+    "only_white_bg": false
   },
   {
     "date": "September 20, 2013",
     "event": "Hiroshi Yamauchi's passing",
-    "only_white_bg": false,
-    "local_image_path": "logos_archives/September_20,_2013_Hiroshi_Yamauchi's_passing.png"
+    "forum_image_url": "https://duck.co/media/h/e/help/5/6/567cf30e15b132280a3b54049d170023.png",
+    "orignal_image_url": "https://duckduckgo.com/assets/logos/hiroshi_yamauchi/logo_homepage.normal.png",
+    "local_image_path": "logos_archives/September_20,_2013_Hiroshi_Yamauchi's_passing.png",
+    "only_white_bg": false
   },
   {
     "date": "September 15, 2013",
     "event": "Voyager becomes the first human-made object to leave the solar system",
-    "only_white_bg": false,
-    "local_image_path": "logos_archives/September_15,_2013_Voyager_becomes_the_first_human-made_object_to_leave_the_solar_system.png"
+    "forum_image_url": "https://duck.co/media/h/e/help/d/7/d77edec7a899762ad1221c2a1d06e520.png",
+    "orignal_image_url": "https://duckduckgo.com/assets/logos/voyager/logo_homepage.normal.png",
+    "local_image_path": "logos_archives/September_15,_2013_Voyager_becomes_the_first_human-made_object_to_leave_the_solar_system.png",
+    "only_white_bg": false
   },
   {
     "date": "August 25, 2013",
     "event": "Sean Connery's 83rd Birthday",
-    "only_white_bg": false,
-    "local_image_path": "logos_archives/August_25,_2013_Sean_Connery's_83rd_Birthday.png"
+    "forum_image_url": "https://duck.co/media/h/e/help/4/f/4f99693af4783bc5585ad7ca7f237941.png",
+    "orignal_image_url": "https://duckduckgo.com/assets/logos/sean_connery/logo_homepage.normal.png",
+    "local_image_path": "logos_archives/August_25,_2013_Sean_Connery's_83rd_Birthday.png",
+    "only_white_bg": false
+  },
+  {
+    "date": "August 13, 2013",
+    "event": "Alfred Hitchcock's 114th birthday",
+    "forum_image_url": null,
+    "orignal_image_url": "https://duckduckgo.com/assets/logos/alfred_hitchcock/logo_homepage.normal.png",
+    "local_image_path": "logos_archives/August_13,_2013_Alfred_Hitchcock's_114th_birthday.png",
+    "only_white_bg": false
   },
   {
     "date": "August 6, 2013",
     "event": "Andy Warhol's 85th Birthday",
-    "only_white_bg": false,
-    "local_image_path": "logos_archives/August_6,_2013_Andy_Warhol's_85th_Birthday.png"
+    "forum_image_url": "https://duck.co/media/h/e/help/f/3/f36bd280e90a513fff7258525738af9b.png",
+    "orignal_image_url": "https://duckduckgo.com/assets/logos/andy_warhol/logo_homepage.normal.png",
+    "local_image_path": "logos_archives/August_6,_2013_Andy_Warhol's_85th_Birthday.png",
+    "only_white_bg": false
+  },
+  {
+    "date": "August 4, 2013",
+    "event": "Louis Armstrong's 112th birthday",
+    "forum_image_url": null,
+    "orignal_image_url": "https://duckduckgo.com/assets/logos/louis_armstrong/logo_homepage.normal.png",
+    "local_image_path": "logos_archives/August_4,_2013_Louis_Armstrong's_112th_birthday.png",
+    "only_white_bg": false
   },
   {
     "date": "July 10, 2013",
     "event": "Mel Blanc's passing (24th anniversary)",
-    "only_white_bg": false,
-    "local_image_path": "logos_archives/July_10,_2013_Mel_Blanc's_passing_(24th_anniversary).png"
+    "forum_image_url": "https://duck.co/media/h/e/help/3/b/3b1674bfbae31c9b3f311f2d500f0541.170220",
+    "orignal_image_url": "https://duckduckgo.com/assets/logos/mel_blanc/logo_homepage.normal.png",
+    "local_image_path": "logos_archives/July_10,_2013_Mel_Blanc's_passing_(24th_anniversary).png",
+    "only_white_bg": false
   },
   {
     "date": "July 8, 2013",
     "event": "Beck's 43rd Birthday",
-    "only_white_bg": false,
-    "local_image_path": "logos_archives/July_8,_2013_Beck's_43rd_Birthday.png"
+    "forum_image_url": "https://duck.co/media/h/e/help/e/e/ee3c594f74aaab0d72f0894162eb4d04.170221",
+    "orignal_image_url": "https://duckduckgo.com/assets/logos/beck/logo_homepage.normal.png",
+    "local_image_path": "logos_archives/July_8,_2013_Beck's_43rd_Birthday.png",
+    "only_white_bg": false
   },
   {
     "date": "July 5, 2013",
     "event": "Douglas Engelbart's passing",
-    "only_white_bg": false,
-    "local_image_path": "logos_archives/July_5,_2013_Douglas_Engelbart's_passing.png"
+    "forum_image_url": "https://duck.co/media/h/e/help/5/f/5f72264c4e6506d547ce6f859bf28459.169316",
+    "orignal_image_url": "https://duckduckgo.com/assets/logos/douglas_englebart/logo_homepage.normal.png",
+    "local_image_path": "logos_archives/July_5,_2013_Douglas_Engelbart's_passing.png",
+    "only_white_bg": false
   },
   {
     "date": "June 25, 2013",
     "event": "George Orwell's 110th Birthday",
-    "only_white_bg": false,
-    "local_image_path": "logos_archives/June_25,_2013_George_Orwell's_110th_Birthday.png"
+    "forum_image_url": "https://duck.co/media/h/e/help/8/1/81bb488c58bceb360daad9c0bc37c2c0.166793",
+    "orignal_image_url": "https://duckduckgo.com/assets/logos/george_orwell/logo_homepage.normal.png",
+    "local_image_path": "logos_archives/June_25,_2013_George_Orwell's_110th_Birthday.png",
+    "only_white_bg": false
   },
   {
     "date": "June 19, 2013 and selected days onwards",
     "event": "In support of the StopWatching.Us campaign",
-    "only_white_bg": false,
-    "local_image_path": "logos_archives/June_19,_2013_and_selected_days_onwards_In_support_of_the_StopWatching.Us_campaign.png"
+    "forum_image_url": "https://duck.co/media/h/e/help/6/c/6cc9a2deb21939a1ee155fd3e432e143.166809",
+    "orignal_image_url": "https://duckduckgo.com/assets/logos/stopwatching.us/logo_homepage.normal.png",
+    "local_image_path": "logos_archives/June_19,_2013_and_selected_days_onwards_In_support_of_the_StopWatching.Us_campaign.png",
+    "only_white_bg": false
   },
   {
     "date": "June 5, 2013",
     "event": "Adam Smith's 110th Birthday",
-    "only_white_bg": false,
-    "local_image_path": "logos_archives/June_5,_2013_Adam_Smith's_110th_Birthday.png"
+    "forum_image_url": "https://duck.co/media/h/e/help/0/3/031657d136026491f7b9755859eccd02.166798",
+    "orignal_image_url": "https://duckduckgo.com/assets/logos/adam_smith/logo_homepage.normal.png",
+    "local_image_path": "logos_archives/June_5,_2013_Adam_Smith's_110th_Birthday.png",
+    "only_white_bg": false
   },
   {
     "date": "May 7, 2013",
     "event": "Johannes Brahms's 180th Birthday",
-    "only_white_bg": false,
-    "local_image_path": "logos_archives/May_7,_2013_Johannes_Brahms's_180th_Birthday.png"
+    "forum_image_url": "https://duck.co/media/h/e/help/8/0/80fee2ecee995091edd46db57c914684.166789",
+    "orignal_image_url": "https://duckduckgo.com/assets/logos/brahms/logo_homepage.normal.png",
+    "local_image_path": "logos_archives/May_7,_2013_Johannes_Brahms's_180th_Birthday.png",
+    "only_white_bg": false
   },
   {
     "date": "April 25, 2013",
     "event": "DNA Day",
-    "only_white_bg": false,
-    "local_image_path": "logos_archives/April_25,_2013_DNA_Day.png"
+    "forum_image_url": "https://duck.co/media/h/e/help/c/3/c3ef239f386fab823947bb55c957049a.166787",
+    "orignal_image_url": "https://duckduckgo.com/assets/logos/dna/logo_homepage.normal.png",
+    "local_image_path": "logos_archives/April_25,_2013_DNA_Day.png",
+    "only_white_bg": false
   },
   {
     "date": "April 14, 2013 and March 19, 2013",
     "event": "Stop CISPA",
-    "only_white_bg": false,
-    "local_image_path": "logos_archives/April_14,_2013_and_March_19,_2013_Stop_CISPA.png"
+    "forum_image_url": "https://duck.co/media/h/e/help/c/8/c8aaef88f478d80c3abf54fffd06f370.131733",
+    "orignal_image_url": "https://duckduckgo.com/assets/logos/cispa/logo_homepage.normal.png",
+    "local_image_path": "logos_archives/April_14,_2013_and_March_19,_2013_Stop_CISPA.png",
+    "only_white_bg": false
   },
   {
     "date": "March 14, 2013",
     "event": "Pi Day",
-    "only_white_bg": false,
-    "local_image_path": "logos_archives/March_14,_2013_Pi_Day.png"
+    "forum_image_url": "https://duck.co/media/h/e/help/6/b/6b13611fa6863eb3262ca0197615e05f.128688",
+    "orignal_image_url": "https://duckduckgo.com/assets/logos/pi/logo_homepage.normal.png",
+    "local_image_path": "logos_archives/March_14,_2013_Pi_Day.png",
+    "only_white_bg": false
   },
   {
     "date": "February 25, 2013",
     "event": "Enrico Caruso's 140th Birthday",
-    "only_white_bg": false,
-    "local_image_path": "logos_archives/February_25,_2013_Enrico_Caruso's_140th_Birthday.png"
+    "forum_image_url": "https://duck.co/media/h/e/help/4/1/4126b15b9bcff77741896c43e8541464.127538",
+    "orignal_image_url": "https://duckduckgo.com/assets/logos/caruso/logo_homepage.normal.png",
+    "local_image_path": "logos_archives/February_25,_2013_Enrico_Caruso's_140th_Birthday.png",
+    "only_white_bg": false
   },
   {
     "date": "February 19, 2013",
     "event": "Nicolaus Copernicus's 540th Birthday",
-    "only_white_bg": false,
-    "local_image_path": "logos_archives/February_19,_2013_Nicolaus_Copernicus's_540th_Birthday.png"
+    "forum_image_url": "https://duck.co/media/h/e/help/2/6/26e8ce9e5e82cad9c80f7a90157813c3.118993",
+    "orignal_image_url": "https://duckduckgo.com/assets/logos/copernicus/logo_homepage.normal.png",
+    "local_image_path": "logos_archives/February_19,_2013_Nicolaus_Copernicus's_540th_Birthday.png",
+    "only_white_bg": false
   },
   {
     "date": "February 14, 2013",
     "event": "Valentine's Day",
-    "only_white_bg": false,
-    "local_image_path": "logos_archives/February_14,_2013_Valentine's_Day.png"
+    "forum_image_url": "https://duck.co/media/h/e/help/2/b/2b63b524e1e0f6aca83ff67ca1902b1c.118994",
+    "orignal_image_url": "https://duckduckgo.com/assets/logos/cupid/logo_homepage.normal.png",
+    "local_image_path": "logos_archives/February_14,_2013_Valentine's_Day.png",
+    "only_white_bg": false
   },
   {
     "date": "January 4, 2013",
     "event": "Issac Newton's 370th Birthday",
-    "only_white_bg": false,
-    "local_image_path": "logos_archives/January_4,_2013_Issac_Newton's_370th_Birthday.png"
+    "forum_image_url": "https://duck.co/media/h/e/help/a/2/a2f9a9cd5156b0e0c87a51a29b4b08fe.118996",
+    "orignal_image_url": "https://duckduckgo.com/assets/logos/newton/logo_homepage.normal.png",
+    "local_image_path": "logos_archives/January_4,_2013_Issac_Newton's_370th_Birthday.png",
+    "only_white_bg": false
   },
   {
     "date": "January 1, 2013",
     "event": "New Year's Day",
-    "only_white_bg": false,
-    "local_image_path": "logos_archives/January_1,_2013_New_Year's_Day.png"
+    "forum_image_url": "https://duck.co/media/h/e/help/b/0/b087daa06efc5d559aaaf7307d86b4f8.102798",
+    "orignal_image_url": "https://duckduckgo.com/assets/logos/2013/logo_homepage.normal.png",
+    "local_image_path": "logos_archives/January_1,_2013_New_Year's_Day.png",
+    "only_white_bg": false
   },
   {
     "date": "December 27, 2012",
     "event": "190th birthday of Louis Pasteur",
-    "only_white_bg": false,
-    "local_image_path": "logos_archives/December_27,_2012_190th_birthday_of_Louis_Pasteur.png"
+    "forum_image_url": "https://duck.co/media/h/e/help/9/5/95c6c99a5ab3f2dc16284ea9fd13156f.102799",
+    "orignal_image_url": "https://duckduckgo.com/assets/logos/louis_pasteur/logo_homepage.normal.png",
+    "local_image_path": "logos_archives/December_27,_2012_190th_birthday_of_Louis_Pasteur.png",
+    "only_white_bg": false
   },
   {
     "date": "December 21, 2012",
     "event": "End of the world",
-    "only_white_bg": false,
-    "local_image_path": "logos_archives/December_21,_2012_End_of_the_world.png"
+    "forum_image_url": "https://duck.co/media/h/e/help/d/7/d7be1361344f43ab23f7d813f14be85b.101463",
+    "orignal_image_url": "https://duckduckgo.com/assets/logos/end_of_world/logo_homepage.normal.png",
+    "local_image_path": "logos_archives/December_21,_2012_End_of_the_world.png",
+    "only_white_bg": false
   },
   {
     "date": "December 18, 2012",
     "event": "25th anniversary of Perl",
-    "only_white_bg": false,
-    "local_image_path": "logos_archives/December_18,_2012_25th_anniversary_of_Perl.png"
+    "forum_image_url": "https://duck.co/media/h/e/help/a/2/a27e1c275660f35bc12cc64f2e695f39.101464",
+    "orignal_image_url": "https://duckduckgo.com/assets/logos/perl25/logo_homepage.normal.png",
+    "local_image_path": "logos_archives/December_18,_2012_25th_anniversary_of_Perl.png",
+    "only_white_bg": false
+  },
+  {
+    "date": "December 3, 2012",
+    "event": "Stop The ITU Internet Coup",
+    "forum_image_url": null,
+    "orignal_image_url": "https://duckduckgo.com/assets/logos/itu/logo_homepage.normal.png",
+    "local_image_path": "logos_archives/December_3,_2012_Stop_The_ITU_Internet_Coup.png",
+    "only_white_bg": false
   },
   {
     "date": "December 1, 2012",
     "event": "World AIDS Day",
-    "only_white_bg": false,
-    "local_image_path": "logos_archives/December_1,_2012_World_AIDS_Day.png"
+    "forum_image_url": "https://duck.co/media/h/e/help/1/1/11d8784a5b865ecea7d23e7229c09555.98178",
+    "orignal_image_url": "https://duckduckgo.com/assets/logos/world_aids_day/logo_homepage.normal.png",
+    "local_image_path": "logos_archives/December_1,_2012_World_AIDS_Day.png",
+    "only_white_bg": false
   },
   {
     "date": "November 28, 2012",
     "event": "In support of updating U.S. privacy laws",
-    "only_white_bg": true,
-    "local_image_path": "logos_archives/November_28,_2012_In_support_of_updating_U.S._privacy_laws.png"
+    "forum_image_url": "https://duck.co/media/h/e/help/e/b/ebca1c42063397647b263e4a5e26a373.95453",
+    "orignal_image_url": null,
+    "local_image_path": "logos_archives/November_28,_2012_In_support_of_updating_U.S._privacy_laws.png",
+    "only_white_bg": true
   },
   {
     "date": "November 26, 2012",
     "event": "Charles Schulz's 90th birthday",
-    "only_white_bg": true,
-    "local_image_path": "logos_archives/November_26,_2012_Charles_Schulz's_90th_birthday.png"
+    "forum_image_url": "https://duck.co/media/h/e/help/3/1/31b6c06f94e2d9c377718d3ebf8e3e9c.94663",
+    "orignal_image_url": "https://duckduckgo.com/assets/logos/snoopy/logo_homepage.normal.png",
+    "local_image_path": "logos_archives/November_26,_2012_Charles_Schulz's_90th_birthday.png",
+    "only_white_bg": false
   },
   {
     "date": "October 31, 2012",
     "event": "Halloween",
-    "only_white_bg": false,
-    "local_image_path": "logos_archives/October_31,_2012_Halloween.png"
+    "forum_image_url": "https://duck.co/media/h/e/help/a/a/aa8640dfcf791b0ad62154386d274286.87533",
+    "orignal_image_url": "https://duckduckgo.com/assets/logos/halloween/logo_homepage.normal.png",
+    "local_image_path": "logos_archives/October_31,_2012_Halloween.png",
+    "only_white_bg": false
   },
   {
     "date": "October 27, 2012",
     "event": "Niccolò Paganini's 230th birthday",
-    "only_white_bg": false,
-    "local_image_path": "logos_archives/October_27,_2012_Niccolò_Paganini's_230th_birthday.png"
+    "forum_image_url": "https://duck.co/media/h/e/help/7/b/7b34511699723174dcad40b7648637ec.86601",
+    "orignal_image_url": "https://duckduckgo.com/assets/logos/paganini/logo_homepage.normal.png",
+    "local_image_path": "logos_archives/October_27,_2012_Niccolò_Paganini's_230th_birthday.png",
+    "only_white_bg": false
   },
   {
     "date": "September 25, 2012",
     "event": "International Talk Like a Pirate Day",
-    "only_white_bg": false,
-    "local_image_path": "logos_archives/September_25,_2012_International_Talk_Like_a_Pirate_Day.png"
+    "forum_image_url": "https://duck.co/media/h/e/help/c/0/c0512b727ee7ee501c5ddfcc1f232558.77478",
+    "orignal_image_url": "https://duckduckgo.com/assets/logos/pirate/logo_homepage.normal.png",
+    "local_image_path": "logos_archives/September_25,_2012_International_Talk_Like_a_Pirate_Day.png",
+    "only_white_bg": false
   },
   {
     "date": "August 26, 2012",
     "event": "Neil Armstrong's passing",
-    "only_white_bg": false,
-    "local_image_path": "logos_archives/August_26,_2012_Neil_Armstrong's_passing.png"
+    "forum_image_url": "https://duck.co/media/h/e/help/1/a/1adddbce3edf2a72f655c773a038c456.72167",
+    "orignal_image_url": "https://duckduckgo.com/assets/logos/neil_armstrong/logo_homepage.normal.png",
+    "local_image_path": "logos_archives/August_26,_2012_Neil_Armstrong's_passing.png",
+    "only_white_bg": false
   },
   {
     "date": "August 3, 2012",
     "event": "National Watermelon Day (United States)",
-    "only_white_bg": false,
-    "local_image_path": "logos_archives/August_3,_2012_National_Watermelon_Day_(United_States).png"
+    "forum_image_url": "https://duck.co/media/h/e/help/2/9/297bb323e931cb6c12a6e5c704fb84c9.65641",
+    "orignal_image_url": "https://duckduckgo.com/assets/logo_homepage.watermelon.png",
+    "local_image_path": "logos_archives/August_3,_2012_National_Watermelon_Day_(United_States).png",
+    "only_white_bg": false
   },
   {
     "date": "July 26, 2012",
     "event": "Blake Edwards's 90th birthday",
-    "only_white_bg": false,
-    "local_image_path": "logos_archives/July_26,_2012_Blake_Edwards's_90th_birthday.png"
+    "forum_image_url": "https://duck.co/media/h/e/help/3/7/37ee5e78d1cabd8b2db6d6bff5a2be9c.62930",
+    "orignal_image_url": "https://duckduckgo.com/assets/logo_homepage.pink_panther.png",
+    "local_image_path": "logos_archives/July_26,_2012_Blake_Edwards's_90th_birthday.png",
+    "only_white_bg": false
   },
   {
     "date": "July 20, 2012",
     "event": "Gregor Mendel's 190th birthday",
-    "only_white_bg": false,
-    "local_image_path": "logos_archives/July_20,_2012_Gregor_Mendel's_190th_birthday.png"
+    "forum_image_url": "https://duck.co/media/h/e/help/8/9/8969af29856e3fb366441dbcd8489991.61820",
+    "orignal_image_url": "https://duckduckgo.com/assets/logo_homepage.mendel.png",
+    "local_image_path": "logos_archives/July_20,_2012_Gregor_Mendel's_190th_birthday.png",
+    "only_white_bg": false
   },
   {
     "date": "July 10, 2012",
     "event": "Nikola Tesla's 156th birthday",
-    "only_white_bg": false,
-    "local_image_path": "logos_archives/July_10,_2012_Nikola_Tesla's_156th_birthday.png"
+    "forum_image_url": "https://duck.co/media/h/e/help/7/9/79fd516d8ff1629dd3ce83f852417551.58740",
+    "orignal_image_url": null,
+    "local_image_path": "logos_archives/July_10,_2012_Nikola_Tesla's_156th_birthday.png",
+    "only_white_bg": false
   },
   {
     "date": "June 23, 2012",
     "event": "Alan Turing's 100th birthday",
-    "only_white_bg": false,
-    "local_image_path": "logos_archives/June_23,_2012_Alan_Turing's_100th_birthday.png"
+    "forum_image_url": "https://duck.co/media/h/e/help/2/c/2cdd5bef38cb00cb4b7d00a24ce88bc7.55388",
+    "orignal_image_url": "https://duckduckgo.com/assets/logo_homepage.alan_turing.png",
+    "local_image_path": "logos_archives/June_23,_2012_Alan_Turing's_100th_birthday.png",
+    "only_white_bg": false
   },
   {
     "date": "June 7, 2012",
     "event": "Ray Bradbury's passing",
-    "only_white_bg": false,
-    "local_image_path": "logos_archives/June_7,_2012_Ray_Bradbury's_passing.png"
+    "forum_image_url": "https://duck.co/media/h/e/help/a/0/a0da853aec19b329a28e74364e5057ec.51692",
+    "orignal_image_url": "https://duckduckgo.com/assets/logo_homepage.ray_bradbury.png",
+    "local_image_path": "logos_archives/June_7,_2012_Ray_Bradbury's_passing.png",
+    "only_white_bg": false
   },
   {
     "date": "May 27, 2012",
     "event": "Ibn Khaldun's 680th birthday",
-    "only_white_bg": false,
-    "local_image_path": "logos_archives/May_27,_2012_Ibn_Khaldun's_680th_birthday.png"
+    "forum_image_url": "https://duck.co/media/h/e/help/d/0/d08874bf86e4372740f7a17596620855.50029",
+    "orignal_image_url": "https://duckduckgo.com/assets/logo_homepage.ibn_khaldun.png",
+    "local_image_path": "logos_archives/May_27,_2012_Ibn_Khaldun's_680th_birthday.png",
+    "only_white_bg": false
   },
   {
     "date": "May 20, 2012",
     "event": "Frédéric Passy's 190th birthday",
-    "only_white_bg": false,
-    "local_image_path": "logos_archives/May_20,_2012_Frédéric_Passy's_190th_birthday.png"
+    "forum_image_url": "https://duck.co/media/h/e/help/9/1/919e0fe747781999656e30321af2390a.50028",
+    "orignal_image_url": "https://duckduckgo.com/assets/logo_homepage.passy.png",
+    "local_image_path": "logos_archives/May_20,_2012_Frédéric_Passy's_190th_birthday.png",
+    "only_white_bg": false
   },
   {
     "date": "May 18, 2012",
     "event": "Bertrand Russell's 140th birthday",
-    "only_white_bg": false,
-    "local_image_path": "logos_archives/May_18,_2012_Bertrand_Russell's_140th_birthday.png"
+    "forum_image_url": "https://duck.co/media/h/e/help/3/7/378076a0c201bcf7eeffc95ff42d9bbb.48625",
+    "orignal_image_url": "https://duckduckgo.com/assets/logo_homepage.bertrand_russell.png",
+    "local_image_path": "logos_archives/May_18,_2012_Bertrand_Russell's_140th_birthday.png",
+    "only_white_bg": false
   },
   {
     "date": "May 17, 2012",
     "event": "1337 Unix time",
-    "only_white_bg": false,
-    "local_image_path": "logos_archives/May_17,_2012_1337_Unix_time.png"
+    "forum_image_url": "https://duck.co/media/h/e/help/8/2/82ab13ee81f3c379cff302f438e2a181.50032",
+    "orignal_image_url": "https://duckduckgo.com/assets/logo_homepage.1337.png",
+    "local_image_path": "logos_archives/May_17,_2012_1337_Unix_time.png",
+    "only_white_bg": false
   },
   {
     "date": "May 5, 2012",
     "event": "Cinco de Mayo",
-    "only_white_bg": false,
-    "local_image_path": "logos_archives/May_5,_2012_Cinco_de_Mayo.png"
+    "forum_image_url": "https://duck.co/media/h/e/help/c/f/cf1e6b20c31f78b2fe1cf7a78f2af46b.50033",
+    "orignal_image_url": null,
+    "local_image_path": "logos_archives/May_5,_2012_Cinco_de_Mayo.png",
+    "only_white_bg": false
   },
   {
     "date": "May 4, 2012",
     "event": "Adam \"MCA\" Yauch's passing",
-    "only_white_bg": false,
-    "local_image_path": "logos_archives/May_4,_2012_Adam__MCA__Yauch's_passing.png"
+    "forum_image_url": "https://duck.co/media/h/e/help/f/7/f7feea41dd21024929b0288ca82222a1.50031",
+    "orignal_image_url": "https://duckduckgo.com/assets/logo_homepage.MCA.png",
+    "local_image_path": "logos_archives/May_4,_2012_Adam__MCA__Yauch's_passing.png",
+    "only_white_bg": false
   },
   {
     "date": "May 3, 2012",
     "event": "George Paget Thomson's 120th birthday",
-    "only_white_bg": false,
-    "local_image_path": "logos_archives/May_3,_2012_George_Paget_Thomson's_120th_birthday.png"
+    "forum_image_url": "https://duck.co/media/h/e/help/4/9/4972d54915eee8988da480599db75e79.48627",
+    "orignal_image_url": null,
+    "local_image_path": "logos_archives/May_3,_2012_George_Paget_Thomson's_120th_birthday.png",
+    "only_white_bg": false
   },
   {
     "date": "April 15, 2012",
     "event": "Leonardo da Vinci's 560th birthday",
-    "only_white_bg": false,
-    "local_image_path": "logos_archives/April_15,_2012_Leonardo_da_Vinci's_560th_birthday.png"
+    "forum_image_url": "https://duck.co/media/h/e/help/a/1/a198d695946acf2a628308eef5011ecc.46430",
+    "orignal_image_url": "https://duckduckgo.com/assets/logo_homepage.davinci.v101.png",
+    "local_image_path": "logos_archives/April_15,_2012_Leonardo_da_Vinci's_560th_birthday.png",
+    "only_white_bg": false
   },
   {
     "date": "April 12, 2012",
     "event": "GitHub's 4th birthday",
-    "only_white_bg": false,
-    "local_image_path": "logos_archives/April_12,_2012_GitHub's_4th_birthday.png"
+    "forum_image_url": "https://duck.co/media/h/e/help/3/7/374274c6367b6141cc252d29f63e0d5c.46444",
+    "orignal_image_url": null,
+    "local_image_path": "logos_archives/April_12,_2012_GitHub's_4th_birthday.png",
+    "only_white_bg": false
   },
   {
     "date": "March 31, 2012",
     "event": "Joseph Haydn's 280th birthday",
-    "only_white_bg": false,
-    "local_image_path": "logos_archives/March_31,_2012_Joseph_Haydn's_280th_birthday.png"
+    "forum_image_url": "https://duck.co/media/h/e/help/a/c/ac4e5a90108a232e2ed7c76b9a3d2a4b.46431",
+    "orignal_image_url": "https://duckduckgo.com/assets/logo_homepage.haydn.v101.png",
+    "local_image_path": "logos_archives/March_31,_2012_Joseph_Haydn's_280th_birthday.png",
+    "only_white_bg": false
   },
   {
     "date": "March 11, 2012",
     "event": "Jean \"Mœbius\" Giraud's passing",
-    "only_white_bg": false,
-    "local_image_path": "logos_archives/March_11,_2012_Jean__Mœbius__Giraud's_passing.png"
+    "forum_image_url": "https://duck.co/media/h/e/help/9/2/92fcb1f30ab859a07d2cb7702d0c3d63.46432",
+    "orignal_image_url": "https://duckduckgo.com/assets/logo_homepage.moebius.v101.png",
+    "local_image_path": "logos_archives/March_11,_2012_Jean__Mœbius__Giraud's_passing.png",
+    "only_white_bg": false
   },
   {
     "date": "March 7, 2012",
     "event": "John Herschel's 220th birthday",
-    "only_white_bg": false,
-    "local_image_path": "logos_archives/March_7,_2012_John_Herschel's_220th_birthday.png"
+    "forum_image_url": "https://duck.co/media/h/e/help/c/e/ce8890a09ef3c9d2273f321b8a4db8c9.46429",
+    "orignal_image_url": "https://duckduckgo.com/assets/logo_homepage.herschel.v101.png",
+    "local_image_path": "logos_archives/March_7,_2012_John_Herschel's_220th_birthday.png",
+    "only_white_bg": false
   },
   {
     "date": "February 29, 2012",
     "event": "DuckDuckGo's first exact birthday",
-    "only_white_bg": false,
-    "local_image_path": "logos_archives/February_29,_2012_DuckDuckGo's_first_exact_birthday.png"
+    "forum_image_url": "https://duck.co/media/h/e/help/1/7/170ea97ebd7978ada1b5e930230a8b9a.46433",
+    "orignal_image_url": "https://duckduckgo.com/assets/logo_homepage.birthday_chocolate_cake.v101.png",
+    "local_image_path": "logos_archives/February_29,_2012_DuckDuckGo's_first_exact_birthday.png",
+    "only_white_bg": false
   },
   {
     "date": "February 26, 2012",
     "event": "Johnny Cash's 80th birthday",
-    "only_white_bg": false,
-    "local_image_path": "logos_archives/February_26,_2012_Johnny_Cash's_80th_birthday.png"
+    "forum_image_url": "https://duck.co/media/h/e/help/3/4/340ea432a2c8b637115ecf46a3582d81.46434",
+    "orignal_image_url": "https://duckduckgo.com/assets/logo_homepage.johnny_cash.v101.png",
+    "local_image_path": "logos_archives/February_26,_2012_Johnny_Cash's_80th_birthday.png",
+    "only_white_bg": false
   },
   {
     "date": "February 14, 2012",
     "event": "Valentine's Day",
-    "only_white_bg": false,
-    "local_image_path": "logos_archives/February_14,_2012_Valentine's_Day.png"
+    "forum_image_url": "https://duck.co/media/h/e/help/1/5/159208f5888f05d6d6c87ce83e225b28.46452",
+    "orignal_image_url": "https://duckduckgo.com/assets/logo_homepage.valentines_day.v101.png",
+    "local_image_path": "logos_archives/February_14,_2012_Valentine's_Day.png",
+    "only_white_bg": false
   },
   {
     "date": "February 4, 2012",
     "event": "Charles Lindbergh's 110th birthday",
-    "only_white_bg": false,
-    "local_image_path": "logos_archives/February_4,_2012_Charles_Lindbergh's_110th_birthday.png"
+    "forum_image_url": "https://duck.co/media/h/e/help/0/6/06d5d48d3cfe433347e0976ea588c94a.46435",
+    "orignal_image_url": "https://duckduckgo.com/assets/logo_homepage.lindbergh.v101.png",
+    "local_image_path": "logos_archives/February_4,_2012_Charles_Lindbergh's_110th_birthday.png",
+    "only_white_bg": false
   },
   {
     "date": "January 28, 2012 and January 29, 2012",
     "event": "The weekend of Data Privacy Day",
-    "only_white_bg": false,
-    "local_image_path": "logos_archives/January_28,_2012_and_January_29,_2012_The_weekend_of_Data_Privacy_Day.png"
+    "forum_image_url": "https://duck.co/media/h/e/help/0/9/0975187f59e10c2a06e9ba0d27aee953.46436",
+    "orignal_image_url": "https://duckduckgo.com/assets/logo_homepage.data_privacy_day_zorro.v101.png",
+    "local_image_path": "logos_archives/January_28,_2012_and_January_29,_2012_The_weekend_of_Data_Privacy_Day.png",
+    "only_white_bg": false
   },
   {
     "date": "January 23, 2012",
     "event": "Édouard Manet's 180th birthday",
-    "only_white_bg": false,
-    "local_image_path": "logos_archives/January_23,_2012_Édouard_Manet's_180th_birthday.png"
+    "forum_image_url": "https://duck.co/media/h/e/help/8/5/85cea1822376c4d078ed4308d62b3a8c.46437",
+    "orignal_image_url": "https://duckduckgo.com/assets/logo_homepage.manet.v101.png",
+    "local_image_path": "logos_archives/January_23,_2012_Édouard_Manet's_180th_birthday.png",
+    "only_white_bg": false
   },
   {
     "date": "January 18, 2012",
     "event": "Day of protest against SOPA and PIPA",
-    "only_white_bg": false,
-    "local_image_path": "logos_archives/January_18,_2012_Day_of_protest_against_SOPA_and_PIPA.png"
+    "forum_image_url": "https://duck.co/media/h/e/help/3/f/3f30bd594931e48e1ec40f72c4d9f135.46450",
+    "orignal_image_url": "https://duckduckgo.com/assets/logo_homepage.stop_sopa_pipa.v101.png",
+    "local_image_path": "logos_archives/January_18,_2012_Day_of_protest_against_SOPA_and_PIPA.png",
+    "only_white_bg": false
   },
   {
     "date": "January 15, 2012",
     "event": "Jean-Baptiste \"Molière\" Poquelin's 390th birthday",
-    "only_white_bg": false,
-    "local_image_path": "logos_archives/January_15,_2012_Jean-Baptiste__Molière__Poquelin's_390th_birthday.png"
+    "forum_image_url": "https://duck.co/media/h/e/help/8/f/8ff4b120ed2d5f7e80eb1aa989981220.46438",
+    "orignal_image_url": "https://duckduckgo.com/assets/logo_homepage.moliere.v101.png",
+    "local_image_path": "logos_archives/January_15,_2012_Jean-Baptiste__Molière__Poquelin's_390th_birthday.png",
+    "only_white_bg": false
   },
   {
     "date": "December 31, 2011",
     "event": "New Year's Eve",
-    "only_white_bg": true,
-    "local_image_path": "logos_archives/December_31,_2011_New_Year's_Eve.png"
+    "forum_image_url": "https://duck.co/media/h/e/help/a/0/a04dda75234dad6f1a1afe19ef94deab.46443",
+    "orignal_image_url": "https://duckduckgo.com/assets/nduck.v104.new_year.png",
+    "local_image_path": "logos_archives/December_31,_2011_New_Year's_Eve.png",
+    "only_white_bg": true
+  },
+  {
+    "date": "December 29, 2011",
+    "event": "Winter Festive",
+    "forum_image_url": null,
+    "orignal_image_url": "https://duckduckgo.com/assets/nduck.v104.winter.png",
+    "local_image_path": "logos_archives/December_29,_2011_Winter_Festive.png",
+    "only_white_bg": true
   },
   {
     "date": "December 10, 2011",
     "event": "Human Rights Day",
-    "only_white_bg": true,
-    "local_image_path": "logos_archives/December_10,_2011_Human_Rights_Day.png"
+    "forum_image_url": "https://duck.co/media/h/e/help/e/0/e06a49bfc87aeacf3460e5e82ced7c57.42797",
+    "orignal_image_url": "https://duckduckgo.com/assets/nduck.v104.human_rights_day.png",
+    "local_image_path": "logos_archives/December_10,_2011_Human_Rights_Day.png",
+    "only_white_bg": true
   },
   {
     "date": "November 18, 2011",
     "event": "Official release of Minecraft",
-    "only_white_bg": true,
-    "local_image_path": "logos_archives/November_18,_2011_Official_release_of_Minecraft.png"
+    "forum_image_url": "https://duck.co/media/h/e/help/a/c/ac63f70b851931b1da2a727e43c19faf.42798",
+    "orignal_image_url": "https://duckduckgo.com/assets/nduck.v104.minecraft.png",
+    "local_image_path": "logos_archives/November_18,_2011_Official_release_of_Minecraft.png",
+    "only_white_bg": true
   },
   {
     "date": "November 16, 2011",
     "event": "American Censorship Day",
-    "only_white_bg": true,
-    "local_image_path": "logos_archives/November_16,_2011_American_Censorship_Day.png"
+    "forum_image_url": "https://duck.co/media/h/e/help/1/5/1553c1648ad5e369159c09da8e8c0bde.42799",
+    "orignal_image_url": "https://duckduckgo.com/assets/nduck.v104.stop_censorship.png",
+    "local_image_path": "logos_archives/November_16,_2011_American_Censorship_Day.png",
+    "only_white_bg": true
   },
   {
     "date": "October 31, 2011",
     "event": "Halloween",
-    "only_white_bg": true,
-    "local_image_path": "logos_archives/October_31,_2011_Halloween.png"
+    "forum_image_url": "https://duck.co/media/h/e/help/2/1/210537276b1312e81287ee5d325c1288.46439",
+    "orignal_image_url": "https://duckduckgo.com/assets/nduck.v104.frankenstein.png",
+    "local_image_path": "logos_archives/October_31,_2011_Halloween.png",
+    "only_white_bg": true
   },
   {
     "date": "October 25, 2011",
     "event": "Pablo Picasso's 130th birthday",
-    "only_white_bg": true,
-    "local_image_path": "logos_archives/October_25,_2011_Pablo_Picasso's_130th_birthday.png"
+    "forum_image_url": "https://duck.co/media/h/e/help/f/8/f8c38e079cae508f5ecec2f2b5d61efa.46445",
+    "orignal_image_url": "https://duckduckgo.com/assets/nduck.v104.pablo_picasso.png",
+    "local_image_path": "logos_archives/October_25,_2011_Pablo_Picasso's_130th_birthday.png",
+    "only_white_bg": true
   },
   {
     "date": "October 24, 2011",
     "event": "John McCarthy's passing",
-    "only_white_bg": true,
-    "local_image_path": "logos_archives/October_24,_2011_John_McCarthy's_passing.png"
+    "forum_image_url": "https://duck.co/media/h/e/help/5/8/58c6fcac869e757e2f60305d85a9025b.46440",
+    "orignal_image_url": "https://duckduckgo.com/assets/nduck.v104.john_mccarthy.png",
+    "local_image_path": "logos_archives/October_24,_2011_John_McCarthy's_passing.png",
+    "only_white_bg": true
   },
   {
     "date": "October 22, 2011",
     "event": "Franz Liszt's 200th birthday",
-    "only_white_bg": true,
-    "local_image_path": "logos_archives/October_22,_2011_Franz_Liszt's_200th_birthday.png"
+    "forum_image_url": "https://duck.co/media/h/e/help/2/3/2375b211f475811b67c01f7f529bc047.46441",
+    "orignal_image_url": "https://duckduckgo.com/assets/nduck.v104.franz_liszt.png",
+    "local_image_path": "logos_archives/October_22,_2011_Franz_Liszt's_200th_birthday.png",
+    "only_white_bg": true
   },
   {
     "date": "October 5, 2011",
     "event": "Steve Jobs's passing",
-    "only_white_bg": true,
-    "local_image_path": "logos_archives/October_5,_2011_Steve_Jobs's_passing.png"
+    "forum_image_url": "https://duck.co/media/h/e/help/e/9/e91ab6e751ce6800363ec8fe244b6ed2.46451",
+    "orignal_image_url": "https://duckduckgo.com/assets/nduck.v104.steve_jobs.png",
+    "local_image_path": "logos_archives/October_5,_2011_Steve_Jobs's_passing.png",
+    "only_white_bg": true
   },
   {
     "date": "October 3, 2011",
     "event": "German Unity Day",
-    "only_white_bg": true,
-    "local_image_path": "logos_archives/October_3,_2011_German_Unity_Day.png"
+    "forum_image_url": "https://duck.co/media/h/e/help/e/1/e14f8f26c0a62f1e2dc7092343e40c68.48645",
+    "orignal_image_url": "https://duckduckgo.com/assets/nduck.v104.germany.png",
+    "local_image_path": "logos_archives/October_3,_2011_German_Unity_Day.png",
+    "only_white_bg": true
   },
   {
     "date": "October 2, 2011",
     "event": "Mohandas Karamchand Gandhi's 142nd birthday",
-    "only_white_bg": true,
-    "local_image_path": "logos_archives/October_2,_2011_Mohandas_Karamchand_Gandhi's_142nd_birthday.png"
+    "forum_image_url": "https://duck.co/media/h/e/help/2/2/22eb791b1576d3ecf434e7aa27c985aa.46442",
+    "orignal_image_url": "https://duckduckgo.com/assets/nduck.v104.non-violence.png",
+    "local_image_path": "logos_archives/October_2,_2011_Mohandas_Karamchand_Gandhi's_142nd_birthday.png",
+    "only_white_bg": true
   },
   {
     "date": "July 24, 2011",
     "event": "Amelia Earhart's 114th birthday",
-    "only_white_bg": true,
-    "local_image_path": "logos_archives/July_24,_2011_Amelia_Earhart's_114th_birthday.png"
+    "forum_image_url": "https://duck.co/media/h/e/help/1/6/16e62f01aa856fcef809279cd44e1912.48649",
+    "orignal_image_url": null,
+    "local_image_path": "logos_archives/July_24,_2011_Amelia_Earhart's_114th_birthday.png",
+    "only_white_bg": true
   },
   {
     "date": "July 14, 2011",
     "event": "Bastille Day",
-    "only_white_bg": true,
-    "local_image_path": "logos_archives/July_14,_2011_Bastille_Day.png"
+    "forum_image_url": "https://duck.co/media/h/e/help/3/7/37725ecb6d17f231129d41a4b6673b8d.48653",
+    "orignal_image_url": null,
+    "local_image_path": "logos_archives/July_14,_2011_Bastille_Day.png",
+    "only_white_bg": true
   },
   {
     "date": "July 10, 2011",
     "event": "Nikola Tesla's 155th birthday",
-    "only_white_bg": true,
-    "local_image_path": "logos_archives/July_10,_2011_Nikola_Tesla's_155th_birthday.png"
+    "forum_image_url": "https://duck.co/media/h/e/help/3/5/35a43840a6bafff8c5907c0c8f8b8c9b.48661",
+    "orignal_image_url": null,
+    "local_image_path": "logos_archives/July_10,_2011_Nikola_Tesla's_155th_birthday.png",
+    "only_white_bg": true
   },
   {
     "date": "July 4, 2011",
     "event": "Independence Day (United States)",
-    "only_white_bg": true,
-    "local_image_path": "logos_archives/July_4,_2011_Independence_Day_(United_States).png"
+    "forum_image_url": "https://duck.co/media/h/e/help/2/b/2bd1c25fdc5b13c0cba4b879aacf218b.46453",
+    "orignal_image_url": null,
+    "local_image_path": "logos_archives/July_4,_2011_Independence_Day_(United_States).png",
+    "only_white_bg": true
   },
   {
     "date": "June 21, 2011",
     "event": "Summer Solstice",
-    "only_white_bg": true,
-    "local_image_path": "logos_archives/June_21,_2011_Summer_Solstice.png"
+    "forum_image_url": "https://duck.co/media/h/e/help/b/0/b0c0b89ad8a91f23901ebc75ce9d52b8.46454",
+    "orignal_image_url": null,
+    "local_image_path": "logos_archives/June_21,_2011_Summer_Solstice.png",
+    "only_white_bg": true
   },
   {
     "date": "June 19, 2011",
     "event": "Father's Day (United States)",
-    "only_white_bg": true,
-    "local_image_path": "logos_archives/June_19,_2011_Father's_Day_(United_States).png"
+    "forum_image_url": "https://duck.co/media/h/e/help/7/e/7e275711ca7dd18da829df3a4b287bf6.46455",
+    "orignal_image_url": null,
+    "local_image_path": "logos_archives/June_19,_2011_Father's_Day_(United_States).png",
+    "only_white_bg": true
   },
   {
     "date": "June 18, 2011",
     "event": "Free RPG Day",
-    "only_white_bg": true,
-    "local_image_path": "logos_archives/June_18,_2011_Free_RPG_Day.png"
+    "forum_image_url": "https://duck.co/media/h/e/help/5/4/54418a22e7583ab1a58d02d8426b1a26.48633",
+    "orignal_image_url": null,
+    "local_image_path": "logos_archives/June_18,_2011_Free_RPG_Day.png",
+    "only_white_bg": true
   },
   {
     "date": "June 15, 2011",
     "event": "Central lunar eclipse",
-    "only_white_bg": true,
-    "local_image_path": "logos_archives/June_15,_2011_Central_lunar_eclipse.png"
+    "forum_image_url": "https://duck.co/media/h/e/help/7/0/700b22a31cda39475ccaefc623cbaae5.48634",
+    "orignal_image_url": null,
+    "local_image_path": "logos_archives/June_15,_2011_Central_lunar_eclipse.png",
+    "only_white_bg": true
   },
   {
     "date": "April 12, 2011",
     "event": "50th anniversary of the first human spaceflight",
-    "only_white_bg": true,
-    "local_image_path": "logos_archives/April_12,_2011_50th_anniversary_of_the_first_human_spaceflight.png"
+    "forum_image_url": "https://duck.co/media/h/e/help/d/a/dab210827d72d683c673e9f353b6ffed.48639",
+    "orignal_image_url": null,
+    "local_image_path": "logos_archives/April_12,_2011_50th_anniversary_of_the_first_human_spaceflight.png",
+    "only_white_bg": true
   },
   {
     "date": "March 17, 2011",
     "event": "Saint Patrick's Day",
-    "only_white_bg": true,
-    "local_image_path": "logos_archives/March_17,_2011_Saint_Patrick's_Day.png"
+    "forum_image_url": "https://duck.co/media/h/e/help/7/4/74a80066e9ea2e9c2ba92be46cce5918.48641",
+    "orignal_image_url": null,
+    "local_image_path": "logos_archives/March_17,_2011_Saint_Patrick's_Day.png",
+    "only_white_bg": true
   },
   {
     "date": "March 12, 2011",
     "event": "Request for donations to the Red Cross after the Japanese earthquake",
-    "only_white_bg": true,
-    "local_image_path": "logos_archives/March_12,_2011_Request_for_donations_to_the_Red_Cross_after_the_Japanese_earthquake.png"
+    "forum_image_url": "https://duck.co/media/h/e/help/8/9/89e31a510004a829fcc2d699a567af01.48643",
+    "orignal_image_url": null,
+    "local_image_path": "logos_archives/March_12,_2011_Request_for_donations_to_the_Red_Cross_after_the_Japanese_earthquake.png",
+    "only_white_bg": true
   },
   {
     "date": "March 8, 2011",
     "event": "Mardi Gras",
-    "only_white_bg": true,
-    "local_image_path": "logos_archives/March_8,_2011_Mardi_Gras.png"
+    "forum_image_url": "https://duck.co/media/h/e/help/4/7/47e6ed954cdd0a019eee889321ab4120.48647",
+    "orignal_image_url": null,
+    "local_image_path": "logos_archives/March_8,_2011_Mardi_Gras.png",
+    "only_white_bg": true
   },
   {
     "date": "February 28, 2011",
     "event": "DuckDuckGo's third observed birthday",
-    "only_white_bg": true,
-    "local_image_path": "logos_archives/February_28,_2011_DuckDuckGo's_third_observed_birthday.png"
+    "forum_image_url": "https://duck.co/media/h/e/help/3/9/3961d737bf1f589d599e4c4d82b29d65.48662",
+    "orignal_image_url": null,
+    "local_image_path": "logos_archives/February_28,_2011_DuckDuckGo's_third_observed_birthday.png",
+    "only_white_bg": true
   },
   {
     "date": "February 14, 2011",
     "event": "Valentine's Day",
-    "only_white_bg": true,
-    "local_image_path": "logos_archives/February_14,_2011_Valentine's_Day.png"
+    "forum_image_url": "https://duck.co/media/h/e/help/5/6/563b8a2aae0bb7fc5898637f2fa1094d.48648",
+    "orignal_image_url": null,
+    "local_image_path": "logos_archives/February_14,_2011_Valentine's_Day.png",
+    "only_white_bg": true
   },
   {
     "date": "October 31, 2010",
     "event": "Halloween",
-    "only_white_bg": true,
-    "local_image_path": "logos_archives/October_31,_2010_Halloween.png"
+    "forum_image_url": "https://duck.co/media/h/e/help/9/7/97a707f14250e8e4782aff4ab640f97d.48651",
+    "orignal_image_url": null,
+    "local_image_path": "logos_archives/October_31,_2010_Halloween.png",
+    "only_white_bg": true
   },
   {
     "date": "September 30, 2010",
     "event": "In honor of a DuckDuckGo-influenced logo on Reddit",
-    "only_white_bg": true,
-    "local_image_path": "logos_archives/September_30,_2010_In_honor_of_a_DuckDuckGo-influenced_logo_on_Reddit.png"
+    "forum_image_url": "https://duck.co/media/h/e/help/f/9/f93d52277dd08d1b03dd01c2f020fb34.48659",
+    "orignal_image_url": null,
+    "local_image_path": "logos_archives/September_30,_2010_In_honor_of_a_DuckDuckGo-influenced_logo_on_Reddit.png",
+    "only_white_bg": true
   }
 ]

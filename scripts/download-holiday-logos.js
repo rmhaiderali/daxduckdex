@@ -1,10 +1,12 @@
 import fs from "fs"
+import pLimit from "p-limit"
 
 const overwrite = false
+const limit = pLimit(10)
 const holidayLogosPath = process.argv[2]
 
 // const source = "makdulac"
-const source = "wayback_machine"
+const source = "original_or_archived_forum"
 
 if (!fs.existsSync(holidayLogosPath)) {
   console.error("[ARG1] File not found: " + holidayLogosPath)
@@ -17,29 +19,40 @@ if (!fs.existsSync("logos_archives")) {
 
 const holidayLogos = JSON.parse(fs.readFileSync(holidayLogosPath, "utf8"))
 
-for (const logo of holidayLogos) {
+async function downloadLogo(logo) {
   const path = logo.local_image_path
 
   if (!overwrite && fs.existsSync(path)) {
     console.log("Already exists: " + path)
-    continue
+    return
   }
 
   const url = {
     makdulac: "https://makdulac.com/" + path,
-    wayback_machine: logo.archive_image_url,
+    original_or_archived_forum:
+      logo.orignal_image_url ||
+      "https://web.archive.org/web/2/" + logo.forum_image_url,
   }[source]
 
-  const res = await fetch(url, { headers: { "sec-fetch-site": "same-origin" } })
+  try {
+    const res = await fetch(url, {
+      headers: { "sec-fetch-site": "same-origin" },
+    })
 
-  if (!res.ok) {
-    console.error("Failed to download: " + url)
-    continue
+    if (!res.ok) {
+      console.error("Failed to download: " + url)
+      return
+    }
+
+    const bytes = await res.bytes()
+    fs.writeFileSync(path, bytes)
+
+    console.log("Downloaded: " + path)
+  } catch (err) {
+    console.error("Error downloading:", url, err.message)
   }
-
-  const bytes = await res.bytes()
-
-  fs.writeFileSync(path, bytes)
-
-  console.log("Downloaded: " + path)
 }
+
+await Promise.all(holidayLogos.map((logo) => limit(() => downloadLogo(logo))))
+
+console.log("All downloads completed.")
