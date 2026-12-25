@@ -1227,12 +1227,12 @@ header {
   width: 420px;
   max-width: 90vw;
   max-height: 90vh;
-  margin: var(--space-md);
   position: relative;
   border: 1px solid var(--color-accent);
   display: flex;
   flex-direction: column;
-  overflow: hidden;
+  overflow: scroll;
+  scrollbar-width: none;
 }
 
 .modal-close-btn {
@@ -1262,7 +1262,7 @@ header {
 
 .modal-header {
   background: rgba(102, 126, 234, 0.2);
-  padding: var(--space-md) var(--space-xl);
+  padding: var(--space-sm) var(--space-xl);
   border-radius: 15px 15px 0 0;
   border-bottom: 1px solid var(--color-accent);
   margin: 0;
@@ -1280,16 +1280,12 @@ header {
   display: flex;
   align-items: center;
   justify-content: center;
-  padding: var(--space-lg);
-  overflow: visible;
-  min-height: 256px;
+  padding: var(--space-md) 0 var(--space-sm);
 }
 
 .modal-image {
-  width: auto;
-  height: auto;
-  max-width: min(256px, calc(90vw - 100px));
-  max-height: min(256px, calc(90vh - 200px));
+  width: min(256px, 80vw);
+  height: min(256px, 80vw);
   object-fit: contain;
   image-rendering: auto;
 }
@@ -1300,14 +1296,16 @@ header {
 }
 
 .modal-info-section {
-  padding: var(--space-md) var(--space-xl);
+  gap: 0.65rem;
+  display: flex;
+  flex-direction: column;
+  padding: var(--space-md) var(--space-xl) 0.75rem;
 }
 
 .modal-discoverer-box {
   background: rgba(255, 255, 255, 0.05);
   padding: var(--space-sm) var(--space-md);
   border-radius: 15px;
-  margin-bottom: var(--space-sm);
 }
 
 .modal-discoverer-text {
@@ -1353,6 +1351,7 @@ header {
   flex-wrap: wrap;
   gap: var(--space-xs);
   justify-content: center;
+  margin-top: var(--space-xs);
 }
 
 .modal-tag {

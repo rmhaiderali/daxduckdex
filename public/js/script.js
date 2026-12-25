@@ -809,10 +809,8 @@ class DaxDuckDex {
 
     const tagsSection = tags?.length
       ? /* HTML */
-        `<div class="modal-tags-section">
-          <div class="modal-tags-container">
-            ${tags.map(tagBuilder).join("")}
-          </div>
+        `<div class="modal-tags-container">
+          ${tags.map(tagBuilder).join("")}
         </div>`
       : ""
 
@@ -843,16 +841,10 @@ class DaxDuckDex {
 
         <div class="modal-bottom-section">
           <div class="modal-info-section">
-            ${discovererSection}${discoveredDateSection}
+            ${discovererSection}${discoveredDateSection}${tagsSection}
           </div>
 
-          ${tags?.length ? `<div class="modal-separator"></div>` : ""}
-          ${tagsSection}
-
-          <div
-            class="modal-ddg-section"
-            ${!tags?.length ? 'style="margin-top: 15px;"' : ""}
-          >
+          <div class="modal-ddg-section">
             <a
               class="modal-ddg-link"
               href="https://duckduckgo.com/?q=${encodeURIComponent(name).replaceAll("%20", "+")}"
