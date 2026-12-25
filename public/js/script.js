@@ -251,11 +251,13 @@ class DaxDuckDex {
       this.dom.loading.style.display = "none"
     } catch (error) {
       console.error("Error:", error)
-      this.dom.loading.innerHTML = `
-                <h3>Loading Error</h3>
-                <p>Unable to load characters. ${error.message}</p>
-                ${this.allCharacters.length ? "<p>Showing cached data.</p>" : ""}
-            `
+      this.dom.loading.innerHTML =
+        /* HTML */
+        `
+          <h3>Loading Error</h3>
+          <p>Unable to load characters. ${error.message}</p>
+          ${this.allCharacters.length ? "<p>Showing cached data.</p>" : ""}
+        `
 
       if (!this.allCharacters.length) {
         this.dom.noResults.style.display = "block"
@@ -632,15 +634,21 @@ class DaxDuckDex {
       cardDiv.setAttribute("role", "button")
       cardDiv.setAttribute("aria-label", `View details for ${character.name}`)
 
-      cardDiv.innerHTML = `
-                ${isNew ? '<div class="new-badge"><img src="./img/new.png" alt="New" /></div>' : ""}
-                <div class="character-image">
-                    <img ${dataSrc} ${imageSrc ? `src="${imageSrc}"` : ""} alt="${character.name}" 
-                         onerror="daxDuckDex.setFallbackImage(event)"
-                         style="opacity: ${opacity}; transition: opacity 0.3s ease">
-                </div>
-                <div class="character-name">${character.name}</div>
-            `
+      cardDiv.innerHTML =
+        /* HTML */
+        `
+          ${isNew ? '<div class="new-badge"><img src="./img/new.png" alt="New" /></div>' : ""}
+          <div class="character-image">
+            <img
+              ${dataSrc}
+              ${imageSrc ? `src="${imageSrc}"` : ""}
+              alt="${character.name}"
+              onerror="daxDuckDex.setFallbackImage(event)"
+              style="opacity: ${opacity}; transition: opacity 0.3s ease"
+            />
+          </div>
+          <div class="character-name">${character.name}</div>
+        `
 
       fragment.appendChild(cardDiv)
     })
@@ -667,57 +675,68 @@ class DaxDuckDex {
       cardDiv.setAttribute("role", "button")
       cardDiv.setAttribute("aria-label", `View details for ${character.name}`)
 
-      cardDiv.innerHTML = `
-                ${isNew ? '<div class="new-badge list-view"><img src="./img/new.png" alt="New" /></div>' : ""}
-                <div class="character-main">
-                    <div class="character-image">
-                        <img ${dataSrc} ${imageSrc ? `src="${imageSrc}"` : ""} alt="${character.name}" 
-                             onerror="daxDuckDex.setFallbackImage(event)"
-                             style="opacity: ${opacity}; transition: opacity 0.3s ease">
-                    </div>
-                    <div class="character-info">
-                        <div class="character-name">${character.name}</div>
-                        ${
-                          character.discoverer
-                            ? `
-                        <div class="character-discoverer">
-                            🧍 Discovered by 
-                            <button class="discoverer-link" 
-                                    data-discoverer="${character.discoverer.replace(/'/g, "\\'")}" 
-                                    title="View all discoveries by ${character.discoverer}">
-                                ${character.discoverer}
-                            </button>
-                        </div>`
-                            : ""
-                        }
-                        ${
-                          character.discovered_date
-                            ? `
-                        <div class="character-date">${this.formatDate(character.discovered_date)}</div>`
-                            : ""
-                        }
-                    </div>
-                </div>
-                ${
-                  character.tags && character.tags.length > 0
-                    ? `
-                <div class="character-tags-container">
-                    <div class="character-tags">
-                        ${character.tags
-                          .map(
-                            (tag) => `
-                        <span class="tag clickable-tag" 
-                              data-tag="${tag.replace(/'/g, "\\'")}" 
-                              title="Search for #${tag}">
-                            #${tag}
-                        </span>`,
-                          )
-                          .join(" ")}
-                    </div>
-                </div>`
-                    : '<div class="character-tags-container"></div>'
-                }
-            `
+      const discovererSection = character.discoverer
+        ? /* HTML */
+          `<div class="character-discoverer">
+            🧍 Discovered by
+            <button
+              class="discoverer-link"
+              data-discoverer="${character.discoverer.replace(/'/g, "\\'")}"
+              title="View all discoveries by ${character.discoverer}"
+            >
+              ${character.discoverer}
+            </button>
+          </div>`
+        : ""
+
+      const discoveredDateSection = character.discovered_date
+        ? /* HTML */
+          `<div class="character-date">
+            ${this.formatDate(character.discovered_date)}
+          </div>`
+        : ""
+
+      const tagBuilder = (tag) =>
+        /* HTML */
+        `<span
+          class="tag clickable-tag"
+          data-tag="${tag.replace(/'/g, "\\'")}"
+          title="Search for #${tag}"
+        >
+          #${tag}
+        </span>`
+
+      const tagsSection =
+        character.tags && character.tags.length > 0
+          ? /* HTML */
+            `<div class="character-tags-container">
+              <div class="character-tags">
+                ${character.tags.map(tagBuilder).join(" ")}
+              </div>
+            </div>`
+          : '<div class="character-tags-container"></div>'
+
+      cardDiv.innerHTML =
+        /* HTML */
+        `
+          ${isNew ? '<div class="new-badge list-view"><img src="./img/new.png" alt="New" /></div>' : ""}
+          <div class="character-main">
+            <div class="character-image">
+              <img
+                ${dataSrc}
+                ${imageSrc ? `src="${imageSrc}"` : ""}
+                alt="${character.name}"
+                onerror="daxDuckDex.setFallbackImage(event)"
+                style="opacity: ${opacity}; transition: opacity 0.3s ease"
+              />
+            </div>
+            <div class="character-info">
+              <div class="character-name">${character.name}</div>
+              ${discovererSection}${discoveredDateSection}
+            </div>
+          </div>
+          ${tagsSection}
+        `
 
       fragment.appendChild(cardDiv)
     })
@@ -757,84 +776,100 @@ class DaxDuckDex {
     const modal = document.createElement("div")
     modal.className = "modal-overlay"
 
-    modal.innerHTML = `
-            <div class="modal-content">
-                <button class="modal-close-btn" 
-                        onclick="daxDuckDex.closeModal()" 
-                        title="Close"
-                        aria-label="Close modal">
-                    ✕
-                </button>
-                
-                <div class="modal-header">
-                    <h2>${name}</h2>
-                </div>
+    const discovererSection = discoverer
+      ? /* HTML */
+        `<div class="modal-discoverer-box">
+          <p class="modal-discoverer-text">
+            Discovered by:
+            <button
+              class="modal-discoverer-link"
+              onclick="daxDuckDex.searchByDiscoverer('${discoverer.replace(/'/g, "\\'")}'); daxDuckDex.closeModal()"
+              title="View all discoveries by ${discoverer}"
+            >
+              ${discoverer}
+            </button>
+          </p>
+        </div>`
+      : ""
 
-                <div class="modal-image-container">
-                    <img class="modal-image" src="${url}" alt="${name}" 
-                         onerror="daxDuckDex.setModalFallbackImage(event)">
-                </div>
+    const discoveredDateSection = discoveredDate
+      ? /* HTML */
+        `<p class="modal-date-text">${this.formatDate(discoveredDate)}</p>`
+      : ""
 
-                <div class="modal-bottom-section">
-                    <div class="modal-info-section">
-                        ${
-                          discoverer
-                            ? `
-                        <div class="modal-discoverer-box">
-                            <p class="modal-discoverer-text">
-                                Discovered by: 
-                                <button class="modal-discoverer-link" 
-                                        onclick="daxDuckDex.searchByDiscoverer('${discoverer.replace(/'/g, "\\'")}'); daxDuckDex.closeModal()" 
-                                        title="View all discoveries by ${discoverer}">
-                                    ${discoverer}
-                                </button>
-                            </p>
-                        </div>`
-                            : ""
-                        }
-                        ${
-                          discoveredDate
-                            ? `
-                        <p class="modal-date-text">${this.formatDate(discoveredDate)}</p>`
-                            : ""
-                        }
-                    </div>
-                    
-                    ${tags?.length ? `<div class="modal-separator"></div>` : ""}
-                    
-                    ${
-                      tags?.length
-                        ? `
-                    <div class="modal-tags-section">
-                        <div class="modal-tags-container">
-                            ${tags
-                              .map(
-                                (tag) => `
-                            <span class="modal-tag" 
-                                  onclick="daxDuckDex.searchByTag('${tag.replace(/'/g, "\\'")}'); daxDuckDex.closeModal()" 
-                                  title="Search for #${tag}">
-                                #${tag}
-                            </span>`,
-                              )
-                              .join("")}
-                        </div>
-                    </div>`
-                        : ""
-                    }
-                    
-                    <div class="modal-ddg-section" ${!tags?.length ? 'style="margin-top: 15px;"' : ""}>
-                        <a class="modal-ddg-link" 
-                           href="https://duckduckgo.com/?q=${encodeURIComponent(name).replaceAll("%20", "+")}" 
-                           target="_blank" 
-                           rel="noopener noreferrer" 
-                           title="Search on DuckDuckGo">
-                            <img class="modal-ddg-logo" src="./img/ddgLogo.png" alt="DuckDuckGo">
-                            Search on DuckDuckGo
-                        </a>
-                    </div>
-                </div>
-            </div>
-        `
+    const tagBuilder = (tag) =>
+      /* HTML */
+      `<span
+        class="modal-tag"
+        onclick="daxDuckDex.searchByTag('${tag.replace(/'/g, "\\'")}'); daxDuckDex.closeModal()"
+        title="Search for #${tag}"
+      >
+        #${tag}
+      </span>`
+
+    const tagsSection = tags?.length
+      ? /* HTML */
+        `<div class="modal-tags-section">
+          <div class="modal-tags-container">
+            ${tags.map(tagBuilder).join("")}
+          </div>
+        </div>`
+      : ""
+
+    modal.innerHTML =
+      /* HTML */
+      `<div class="modal-content">
+        <button
+          class="modal-close-btn"
+          onclick="daxDuckDex.closeModal()"
+          title="Close"
+          aria-label="Close modal"
+        >
+          ✕
+        </button>
+
+        <div class="modal-header">
+          <h2>${name}</h2>
+        </div>
+
+        <div class="modal-image-container">
+          <img
+            class="modal-image"
+            src="${url}"
+            alt="${name}"
+            onerror="daxDuckDex.setModalFallbackImage(event)"
+          />
+        </div>
+
+        <div class="modal-bottom-section">
+          <div class="modal-info-section">
+            ${discovererSection}${discoveredDateSection}
+          </div>
+
+          ${tags?.length ? `<div class="modal-separator"></div>` : ""}
+          ${tagsSection}
+
+          <div
+            class="modal-ddg-section"
+            ${!tags?.length ? 'style="margin-top: 15px;"' : ""}
+          >
+            <a
+              class="modal-ddg-link"
+              href="https://duckduckgo.com/?q=${encodeURIComponent(name).replaceAll("%20", "+")}"
+              target="_blank"
+              rel="noopener noreferrer"
+              title="Search on DuckDuckGo"
+            >
+              <img
+                class="modal-ddg-logo"
+                src="./img/ddgLogo.png"
+                alt="DuckDuckGo"
+              />
+              Search on DuckDuckGo
+            </a>
+          </div>
+        </div>
+      </div>`
 
     modal.onclick = (e) => {
       if (e.target === modal) {
@@ -881,33 +916,43 @@ class DaxDuckDex {
         this.dom.stats.innerHTML = `${filtered} character${filtered !== 1 ? "s" : ""} discovered by ${discovererName}`
 
         if (redditDiscoverer) {
-          this.dom.stats.innerHTML += `
-            <a href="https://www.reddit.com/user/${redditDiscoverer.discoverer}" 
-              target="_blank" 
-              rel="noopener noreferrer" 
-              title="View ${redditDiscoverer.discoverer}'s Reddit profile" 
-              style="display: inline-block; vertical-align: middle;">
-                <img src="./img/redditLink.webp" 
-                    alt="Open Reddit profile" 
-                    style="width: 18px; height: 18px; opacity: 0.7; transition: opacity 0.3s ease;" 
-                    onmouseover="this.style.opacity='1'" 
-                    onmouseout="this.style.opacity='0.7'">
-              </a>`
+          this.dom.stats.innerHTML +=
+            /* HTML */
+            ` <a
+              href="https://www.reddit.com/user/${redditDiscoverer.discoverer}"
+              target="_blank"
+              rel="noopener noreferrer"
+              title="View ${redditDiscoverer.discoverer}'s Reddit profile"
+              style="display: inline-block; vertical-align: middle;"
+            >
+              <img
+                src="./img/redditLink.webp"
+                alt="Open Reddit profile"
+                style="width: 18px; height: 18px; opacity: 0.7; transition: opacity 0.3s ease;"
+                onmouseover="this.style.opacity='1'"
+                onmouseout="this.style.opacity='0.7'"
+              />
+            </a>`
         }
 
         if (discordDiscoverer) {
-          this.dom.stats.innerHTML += `
-            <a href="https://discord.com/users/${discordDiscoverer.discoverer_id}" 
-              target="_blank" 
-              rel="noopener noreferrer" 
-              title="View ${discordDiscoverer.discoverer}'s Discord profile" 
-              style="display: inline-block; vertical-align: middle;">
-                <img src="./img/discordLink.webp" 
-                    alt="Open Discord profile" 
-                    style="width: 18px; height: 18px; opacity: 0.7; transition: opacity 0.3s ease;" 
-                    onmouseover="this.style.opacity='1'" 
-                    onmouseout="this.style.opacity='0.7'">
-              </a>`
+          this.dom.stats.innerHTML +=
+            /* HTML */
+            ` <a
+              href="https://discord.com/users/${discordDiscoverer.discoverer_id}"
+              target="_blank"
+              rel="noopener noreferrer"
+              title="View ${discordDiscoverer.discoverer}'s Discord profile"
+              style="display: inline-block; vertical-align: middle;"
+            >
+              <img
+                src="./img/discordLink.webp"
+                alt="Open Discord profile"
+                style="width: 18px; height: 18px; opacity: 0.7; transition: opacity 0.3s ease;"
+                onmouseover="this.style.opacity='1'"
+                onmouseout="this.style.opacity='0.7'"
+              />
+            </a>`
         }
       } else {
         this.dom.stats.textContent = `${filtered} of ${total} character${total !== 1 ? "s" : ""}`
@@ -1056,21 +1101,26 @@ class DaxDuckDex {
       this.filteredArchives.forEach((archive) => {
         const cardDiv = document.createElement("div")
         cardDiv.className = "archive-card"
-        cardDiv.innerHTML = `
-                    <img src="${archive.local_image_path}" 
-                         alt="${archive.event}" 
-                         class="archive-image"
-                         loading="lazy"
-                         style="background:${archive.only_white_bg ? "white" : ""}"
-                         onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
-                    <div class="archive-placeholder" style="display: none; height: 200px; background: var(--color-accent); align-items: center; justify-content: center; color: var(--color-text-light);">
-                        <span>Image not available</span>
-                    </div>
-                    <div class="archive-content">
-                        <div class="archive-date">${archive.date}</div>
-                        <h3 class="archive-event">${archive.event}</h3>
-                    </div>
-                `
+        cardDiv.innerHTML =
+          /* HTML */
+          `<img
+              src="${archive.local_image_path}"
+              alt="${archive.event}"
+              class="archive-image"
+              loading="lazy"
+              style="background:${archive.only_white_bg ? "white" : ""}"
+              onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';"
+            />
+            <div
+              class="archive-placeholder"
+              style="display: none; height: 200px; background: var(--color-accent); align-items: center; justify-content: center; color: var(--color-text-light);"
+            >
+              <span>Image not available</span>
+            </div>
+            <div class="archive-content">
+              <div class="archive-date">${archive.date}</div>
+              <h3 class="archive-event">${archive.event}</h3>
+            </div>`
 
         fragment.appendChild(cardDiv)
       })
@@ -1158,10 +1208,12 @@ class DaxDuckDex {
   showUpdateNotification() {
     const notification = document.createElement("div")
     notification.className = "update-notification"
-    notification.innerHTML = `
-            <span>🆕 New characters detected!</span>
-            <button onclick="this.parentElement.remove()">✕</button>
-        `
+    notification.innerHTML =
+      /* HTML */
+      `
+        <span>🆕 New characters detected!</span>
+        <button onclick="this.parentElement.remove()">✕</button>
+      `
 
     document.body.appendChild(notification)
 
