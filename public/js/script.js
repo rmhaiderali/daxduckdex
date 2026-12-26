@@ -1090,17 +1090,22 @@ class DaxDuckDex {
 
       const fragment = document.createDocumentFragment()
 
+      const archiveURL =
+        "https://rmhaiderali.github.io/static-files/duckduckgo-logos-archive/"
+
       this.filteredArchives.forEach((archive) => {
+        const url = new URL(archive.orignal_url || archive.forum_url)
+        const ext = url.pathname.endsWith(".png") ? "" : "%23.png"
         const cardDiv = document.createElement("div")
         cardDiv.className = "archive-card"
         cardDiv.innerHTML =
           /* HTML */
           `<img
-              src="${archive.local_image_path}"
+              src="${archiveURL + url.hostname + url.pathname + ext}"
               alt="${archive.event}"
               class="archive-image"
               loading="lazy"
-              style="background:${archive.only_white_bg ? "white" : ""}"
+              style="${archive.only_white_bg ? "background:white" : ""}"
               onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';"
             />
             <div

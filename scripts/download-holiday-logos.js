@@ -1,58 +1,59 @@
 import fs from "fs"
+import path from "path"
 import pLimit from "p-limit"
+import { fetch } from "undici"
+
+import defaultUrls from "./extract-holiday-logos-downloadable.js"
 
 const overwrite = false
 const limit = pLimit(10)
-const holidayLogosPath = process.argv[2]
+const urlsFilePath = process.argv[2]
 
-// const source = "makdulac"
-const source = "original_or_archived_forum"
+const urls = urlsFilePath
+  ? JSON.parse(fs.readFileSync(urlsFilePath, "utf8"))
+  : defaultUrls
 
-if (!fs.existsSync(holidayLogosPath)) {
-  console.error("[ARG1] File not found: " + holidayLogosPath)
-  process.exit(1)
-}
+async function downloadFile({ url, isArchive }) {
+  const parsedURL = new URL(url)
 
-if (!fs.existsSync("logos_archives")) {
-  fs.mkdirSync("logos_archives")
-}
+  const filePath =
+    "downloads/" +
+    parsedURL.hostname +
+    parsedURL.pathname +
+    (parsedURL.pathname.match(/\.(png|svg)$/) ? "" : "#.png")
 
-const holidayLogos = JSON.parse(fs.readFileSync(holidayLogosPath, "utf8"))
+  const exist = fs.existsSync(filePath)
 
-async function downloadLogo(logo) {
-  const path = logo.local_image_path
-
-  if (!overwrite && fs.existsSync(path)) {
-    console.log("Already exists: " + path)
+  if (!overwrite && exist) {
+    console.log("Already exists: " + filePath)
     return
   }
 
-  const url = {
-    makdulac: "https://makdulac.com/" + path,
-    original_or_archived_forum:
-      logo.orignal_image_url ||
-      "https://web.archive.org/web/2/" + logo.forum_image_url,
-  }[source]
+  if (!exist) {
+    fs.mkdirSync(path.dirname(filePath), { recursive: true })
+  }
+
+  const prefix = isArchive ? "https://web.archive.org/web/2/" : ""
 
   try {
-    const res = await fetch(url, {
-      headers: { "sec-fetch-site": "same-origin" },
-    })
+    const headers = { "sec-fetch-site": "same-origin" }
+
+    const res = await fetch(prefix + url, { headers })
 
     if (!res.ok) {
-      console.error("Failed to download: " + url)
+      console.error("HTTP " + res.status + " : " + url)
       return
     }
 
     const bytes = await res.bytes()
-    fs.writeFileSync(path, bytes)
+    fs.writeFileSync(filePath, bytes)
 
-    console.log("Downloaded: " + path)
+    console.log("Downloaded: " + filePath)
   } catch (err) {
     console.error("Error downloading:", url, err.message)
   }
 }
 
-await Promise.all(holidayLogos.map((logo) => limit(() => downloadLogo(logo))))
+await Promise.all(urls.map((url) => limit(() => downloadFile(url))))
 
 console.log("All downloads completed.")

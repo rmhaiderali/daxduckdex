@@ -1,10 +1,9 @@
 import fs from "fs"
 import { parse as htmlParse } from "node-html-parser"
 
-process.chdir(import.meta.dirname)
-
 // https://duck.co/help/settings/holiday-logos
-const html = fs.readFileSync("holiday-logos.html", "utf8")
+const htmlFilePath = import.meta.dirname + "/holiday-logos.html"
+const html = fs.readFileSync(htmlFilePath, "utf8")
 
 const doc = htmlParse(html)
 
@@ -458,14 +457,10 @@ const orignalImageUrlsNotOnForum = [
 ].map((l) => {
   const url = l.url
   delete l.url
-  l.forum_image_url = null
-  l.orignal_image_url = url
+  l.forum_url = null
+  l.orignal_url = url
   return l
 })
-
-function cleanFileName(string) {
-  return string.replace(/[ ":]/g, "_")
-}
 
 function cleanDate(string) {
   return new Date(string.split(" and ")[0])
@@ -496,21 +491,18 @@ const logos = doc
 
     if (eventCorrections[event]) event = eventCorrections[event]
 
-    const forum_image_url = tr.children[2].children[0]
+    const forum_url = tr.children[2].children[0]
       .getAttribute("src")
       .trim()
       .replace(/(https?:\/\/web\.archive\.org)?\/web\/.*?\//i, "")
 
-    const orignal_image_url = orignalImageUrls.find((l) => l.date === date).url
+    const orignal_url = orignalImageUrls.find((l) => l.date === date).url
 
-    return { date, event, forum_image_url, orignal_image_url }
+    return { date, event, forum_url, orignal_url }
   })
   .concat(orignalImageUrlsNotOnForum)
 
 logos.forEach((l) => {
-  l.local_image_path =
-    "logos_archives/" + cleanFileName(l.date + " " + l.event) + ".png"
-
   l.only_white_bg =
     onlyWhiteBackgrounds.includes(l.date) ||
     cleanDate(l.date) < new Date("2012-01-01")
@@ -520,4 +512,12 @@ logos.forEach((l) => {
 
 logos.sort((a, b) => cleanDate(b.date) - cleanDate(a.date))
 
-fs.writeFileSync("holiday-logos.json", JSON.stringify(logos, null, 2))
+function stringify(object) {
+  return JSON.stringify(object, null, 2) + "\n"
+}
+
+if (import.meta.main) {
+  fs.writeFileSync("holiday-logos.json", stringify(logos))
+}
+
+export default logos
