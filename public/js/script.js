@@ -1423,7 +1423,7 @@ class RedditSubmissionManager {
     }
 
     const characterName = this.dom.characterName.value.trim()
-    // const additionalInfo = this.dom.additionalInfo.value.trim()
+    const additionalInfo = this.dom.additionalInfo.value.trim()
 
     if (!characterName) {
       this.showError("Please enter a character name.")
@@ -1461,7 +1461,7 @@ class RedditSubmissionManager {
         },
         body: JSON.stringify({
           characterName,
-          // additionalInfo,
+          additionalInfo,
         }),
       })
 

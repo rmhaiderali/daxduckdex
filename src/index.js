@@ -1,3 +1,4 @@
+import { inspect } from "node:util"
 import { connect } from "cloudflare:sockets"
 
 import jwt from "jsonwebtoken"
@@ -160,6 +161,8 @@ export default {
         if (!user) return errRes("Not authenticated", { status: 401 })
 
         const json = await request.json()
+
+        console.log("JSON", inspect(json, { colors: false }))
 
         const characterName = removeAccents(
           json.characterName?.trim?.().replace(/\s+/g, " "),
