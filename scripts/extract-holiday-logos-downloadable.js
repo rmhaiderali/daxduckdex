@@ -7,6 +7,37 @@ const urls = []
 
 const notAnArchive = (url) => ({ url, isArchive: false })
 
+// https://duck.co/blog/logos-homepage
+// https://duck.co/forum/thread/1621/ddg-doctor-who-anniversary-logo-for-november-23rd
+// https://duck.co/forum/thread/4960/doodle-suggestion-63rd-anniversary-of-bjarne-str
+
+const neverWentLive = [
+  // Nikola Tesla's birthday
+  "https://i.imgur.com/NUE3sPJ.gif",
+  // 1 Million Searches
+  "https://i.imgur.com/L1U1XkL.gif",
+  // Ducky New Year
+  "https://i.imgur.com/4Szv4Tf.png",
+  // Mayan Long Count Calendar (December 21, 2012)
+  "https://i.imgur.com/Yz1ovQD.png",
+  // Hipster Dax the Duck
+  "https://i.imgur.com/jRqblDy.png",
+  // Hiroshi Yamauchi's passing
+  "https://i.imgur.com/ISDMacw.png",
+  // On Holiday
+  "https://i.imgur.com/HYQP48H.png",
+  // A. A. Milne's birthday
+  "https://i.imgur.com/Sw5NVCE.png",
+  // Doctor Who
+  "https://i.imgur.com/tDk2tTy.png",
+  // Bjarne Stroutrup's birthday
+  "https://i.imgur.com/aebAhkW.png",
+]
+
+neverWentLive.forEach((u) => {
+  urls.push(notAnArchive(u))
+})
+
 const defaultLogos = [
   "https://duckduckgo.com/assets/nduck.v104.normal.png",
   "https://duckduckgo.com/assets/logo_homepage.hdpi.v101.png",

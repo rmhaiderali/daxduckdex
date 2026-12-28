@@ -19,8 +19,8 @@ const success = []
 const failure = []
 
 process.on("exit", () => {
-  fs.writeFileSync(dir + "stdout.txt", success.sort().join("\n"))
-  fs.writeFileSync(dir + "stderr.txt", failure.sort().join("\n"))
+  fs.writeFileSync(dir + "stdout.txt", success.sort().join("\n") + "\n")
+  fs.writeFileSync(dir + "stderr.txt", failure.sort().join("\n") + "\n")
 })
 
 async function downloadFile({ url, isArchive }) {
@@ -30,7 +30,7 @@ async function downloadFile({ url, isArchive }) {
     dir +
     parsedURL.hostname +
     parsedURL.pathname +
-    (parsedURL.pathname.match(/\.(png|svg)$/) ? "" : "#.png")
+    (parsedURL.pathname.match(/\.(png|svg|gif)$/) ? "" : "#.png")
 
   const exist = fs.existsSync(filePath)
 
