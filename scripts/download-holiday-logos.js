@@ -13,11 +13,21 @@ const urls = urlsFilePath
   ? JSON.parse(fs.readFileSync(urlsFilePath, "utf8"))
   : defaultUrls
 
+const dir = "downloads/"
+
+const success = []
+const failure = []
+
+process.on("exit", () => {
+  fs.writeFileSync(dir + "stdout.txt", success.sort().join("\n"))
+  fs.writeFileSync(dir + "stderr.txt", failure.sort().join("\n"))
+})
+
 async function downloadFile({ url, isArchive }) {
   const parsedURL = new URL(url)
 
   const filePath =
-    "downloads/" +
+    dir +
     parsedURL.hostname +
     parsedURL.pathname +
     (parsedURL.pathname.match(/\.(png|svg)$/) ? "" : "#.png")
@@ -25,6 +35,7 @@ async function downloadFile({ url, isArchive }) {
   const exist = fs.existsSync(filePath)
 
   if (!overwrite && exist) {
+    success.push("Done: " + filePath)
     console.log("Already exists: " + filePath)
     return
   }
@@ -41,16 +52,21 @@ async function downloadFile({ url, isArchive }) {
     const res = await fetch(prefix + url, { headers })
 
     if (!res.ok) {
-      console.error("HTTP " + res.status + " : " + url)
+      const msg = "HTTP " + res.status + " : " + url
+      failure.push(msg)
+      console.error(msg)
       return
     }
 
     const bytes = await res.bytes()
     fs.writeFileSync(filePath, bytes)
 
+    success.push("Done: " + filePath)
     console.log("Downloaded: " + filePath)
   } catch (err) {
-    console.error("Error downloading:", url, err.message)
+    const msg = "Error :" + url + "\n" + err.message
+    failure.push(msg)
+    console.error(msg)
   }
 }
 

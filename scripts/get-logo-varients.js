@@ -34,21 +34,24 @@ function getLogoVarients(logo = "") {
       const v = slug.split(".").pop()
       const hasV = Boolean(v.match(/^v\d{3}$/))
 
-      const pngs =
-        !hasV || !["v106"].includes(v)
-          ? [
-              assets + "logo_homepage." + slug + ".png",
-              assets + "logo_homepage_mobile." + slug + ".png",
-            ]
-          : []
+      const pngs = []
 
-      const svgs =
-        hasV && !["v101", "v102"].includes(v)
-          ? [
-              assets + "logo_homepage." + slug + ".svg",
-              assets + "logo_homepage_mobile." + slug + ".svg",
-            ]
-          : []
+      if (!hasV || !["v106"].includes(v)) {
+        pngs.push(assets + "logo_homepage." + slug + ".png")
+        pngs.push(assets + "logo_homepage_mobile." + slug + ".png")
+      }
+
+      const svgs = []
+
+      if (hasV && !["v101", "v102"].includes(v)) {
+        svgs.push(assets + "logo_homepage." + slug + ".svg")
+        svgs.push(assets + "logo_homepage_mobile." + slug + ".svg")
+      }
+
+      if (hasV && ["v108", "v109"].includes(v)) {
+        svgs.push(assets + "logo_header." + v + ".svg")
+        svgs.push(assets + "logo_header_mobile." + v + ".svg")
+      }
 
       return pngs.concat(svgs)
     case 3:
