@@ -139,15 +139,22 @@ body {
   font-size: var(--text-base);
   line-height: var(--leading-normal);
   background: var(--color-primary);
-  min-height: 100vh;
+  min-height: 100dvh;
   color: var(--color-text);
   font-display: swap;
+  display: flex;
+  flex-direction: column;
 }
 
 .container {
   max-width: 1200px;
   margin: 0 auto;
   padding: var(--space-md);
+  width: 100%;
+}
+
+.grow {
+  flex-grow: 1;
 }
 
 header {
@@ -1250,8 +1257,8 @@ header {
   border-radius: 15px;
   text-align: center;
   width: 420px;
-  max-width: 90vw;
-  max-height: 90vh;
+  max-width: 90dvw;
+  max-height: 90dvh;
   position: relative;
   border: 1px solid var(--color-accent);
   display: flex;
@@ -1309,8 +1316,8 @@ header {
 }
 
 .modal-image {
-  width: min(256px, 80vw);
-  height: min(256px, 80vw);
+  width: min(256px, 80dvw, 80dvh);
+  height: min(256px, 80dvw, 80dvh);
   object-fit: contain;
   image-rendering: auto;
 }
@@ -2318,5 +2325,41 @@ header {
   }
   to {
     transform: rotate(360deg);
+  }
+}
+
+.loading-dots {
+  width: 36px;
+  fill: currentColor;
+}
+
+@media (min-width: 768px) {
+  .loading-dots {
+    width: 40px;
+  }
+}
+
+.loading-dots > circle {
+  opacity: 0.2;
+  animation: loading-dots 1.5s ease-in-out infinite;
+}
+
+.loading-dots > circle:nth-child(2) {
+  animation-delay: 0.2s;
+}
+
+.loading-dots > circle:nth-child(3) {
+  animation-delay: 0.4s;
+}
+
+@keyframes loading-dots {
+  0%,
+  60%,
+  100% {
+    opacity: 0.2;
+  }
+
+  30% {
+    opacity: 0.8;
   }
 }
