@@ -33,23 +33,34 @@ function errRes(message, options) {
 }
 
 async function getImageLinkFromCharacterName(characterName, proxy) {
-  const client = new Client({ connect, proxy })
+  let client
+  let html
 
-  const response = await client.fetch(
-    "https://duckduckgo.com/?q=" + encodeURIComponent(characterName),
-  )
+  try {
+    client = new Client({ connect, proxy })
 
-  if (!response.ok) {
-    console.log("Response Status: " + response.status)
+    const response = await client.fetch(
+      "https://duckduckgo.com/?q=" + encodeURIComponent(characterName),
+    )
+
+    if (!response.ok) {
+      console.log("Response Status: " + response.status)
+      return new HttpError("Failed to fetch DuckDuckGo Page", 502)
+    }
+
+    if (!response.headers.get("content-type")?.includes("text/html")) {
+      console.log("URL did not return HTML content")
+      return new HttpError("Failed to fetch DuckDuckGo Page", 502)
+    }
+
+    html = await response.text()
+  } catch (error) {
+    console.log("Fetch failed:", error)
     return new HttpError("Failed to fetch DuckDuckGo Page", 502)
+  } finally {
+    await client?.close().catch((e) => console.log("Close failed:", e))
   }
 
-  if (!response.headers.get("content-type")?.includes("text/html")) {
-    console.log("URL did not return HTML content")
-    return new HttpError("Failed to fetch DuckDuckGo Page", 502)
-  }
-
-  const html = await response.text()
   const document = htmlParse(html)
 
   const headerLogo = document.querySelector(".header__logo")
