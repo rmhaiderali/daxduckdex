@@ -143,34 +143,44 @@ class DaxDuckDex {
   }
 
   setupHashHandler() {
-    function openSection(section) {
-      const activeSection = document
-        .querySelector(".nav-link.active")
-        .getAttribute("data-section")
+    const otherSections = new Set(["submit", "archives", "about"])
+    const links = document.querySelectorAll("a.nav-link[data-section]")
 
-      if (activeSection === section) return
-
-      const selector = 'a[data-section="' + section + '"]'
-      const sectionLink = document.querySelector(selector)
-      if (sectionLink) sectionLink.click()
+    function pushWithNoHash() {
+      if (!window.location.hash) return
+      const url = window.location.pathname + window.location.search
+      window.history.pushState(null, "", url)
     }
 
-    function removeHash() {
+    function replaceWithNoHash() {
       const url = window.location.pathname + window.location.search
       window.history.replaceState(null, "", url)
     }
 
+    function openSection(section) {
+      const selector = "a.nav-link[data-section='" + section + "']"
+      const link = document.querySelector(selector)
+      if (link && !link.classList.contains("active")) link.click()
+    }
+
     function handleHashChange() {
       const hash = window.location.hash.slice(1)
+      const isOtherSection = otherSections.has(hash)
 
-      if (["submit", "archives", "about"].includes(hash)) {
-        openSection(hash)
-        return
-      }
+      if (hash && !isOtherSection) replaceWithNoHash()
 
-      if (hash) removeHash()
-      openSection("dex")
+      openSection(isOtherSection ? hash : "dex")
     }
+
+    links.forEach((link) => {
+      link.addEventListener("click", (event) => {
+        event.preventDefault()
+        const section = link.getAttribute("data-section")
+
+        if (otherSections.has(section)) window.location.hash = section
+        else pushWithNoHash()
+      })
+    })
 
     handleHashChange()
     window.addEventListener("hashchange", handleHashChange)
@@ -410,7 +420,7 @@ class DaxDuckDex {
           return a.name.localeCompare(b.name)
         case 1: // Z → A
           return b.name.localeCompare(a.name)
-        case 2: // Newest
+        case 2: // Latest
           return (
             new Date(b.discovered_date) - new Date(a.discovered_date) ||
             new Date(b.created_at) - new Date(a.created_at)
@@ -501,7 +511,7 @@ class DaxDuckDex {
   }
 
   updateSortOrderUI() {
-    this.dom.sortOrderText.textContent = ["A → Z", "Z → A", "Newest", "Oldest"][
+    this.dom.sortOrderText.textContent = ["A → Z", "Z → A", "Latest", "Oldest"][
       this.sortOrder
     ]
     this.dom.sortOrderIcon.textContent = ["⬆️", "⬇️", "🆕", "🦕"][

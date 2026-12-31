@@ -52,6 +52,7 @@
   margin: 0;
   padding: 0;
   box-sizing: border-box;
+  -webkit-tap-highlight-color: transparent;
 }
 
 .engagement-bar {
@@ -254,14 +255,25 @@ header {
   transform: scale(0.8);
 }
 
-.nav-link:hover {
+.nav-link:active {
   color: var(--color-text-light);
-  transform: translateY(-1px);
 }
 
-.nav-link:hover::before {
+.nav-link:active::before {
   opacity: 0.2;
   transform: scale(1);
+}
+
+@media (hover: hover) {
+  .nav-link:hover {
+    color: var(--color-text-light);
+    transform: translateY(-1px);
+  }
+
+  .nav-link:hover::before {
+    opacity: 0.2;
+    transform: scale(1);
+  }
 }
 
 .nav-link.active {
@@ -284,8 +296,14 @@ header {
   color: rgba(255, 200, 100, 0.9);
 }
 
-.nav-link[data-section="submit"]:hover {
+.nav-link[data-section="submit"]:active {
   color: #fff3cd;
+}
+
+@media (hover: hover) {
+  .nav-link[data-section="submit"]:hover {
+    color: #fff3cd;
+  }
 }
 
 .nav-link[data-section="submit"]::before {
