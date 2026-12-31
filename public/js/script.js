@@ -854,7 +854,7 @@ class DaxDuckDex {
             >
               <img
                 class="modal-ddg-logo"
-                src="./img/ddgLogo.png"
+                src="./img/ddgLogo.svg"
                 alt="DuckDuckGo"
               />
               Search on DuckDuckGo
@@ -918,9 +918,9 @@ class DaxDuckDex {
               style="display: inline-block; vertical-align: middle;"
             >
               <img
-                src="./img/redditLink.webp"
+                src="./img/reddit.svg"
                 alt="Open Reddit profile"
-                style="width: 18px; height: 18px; opacity: 0.7; transition: opacity 0.3s ease;"
+                style="width: 18px; height: 18px; border-radius: 50%; opacity: 0.7; transition: opacity 0.3s ease;"
                 onmouseover="this.style.opacity='1'"
                 onmouseout="this.style.opacity='0.7'"
               />
@@ -938,9 +938,9 @@ class DaxDuckDex {
               style="display: inline-block; vertical-align: middle;"
             >
               <img
-                src="./img/discordLink.webp"
+                src="./img/discord.svg"
                 alt="Open Discord profile"
-                style="width: 18px; height: 18px; opacity: 0.7; transition: opacity 0.3s ease;"
+                style="width: 18px; height: 18px; border-radius: 50%; opacity: 0.7; transition: opacity 0.3s ease;"
                 onmouseover="this.style.opacity='1'"
                 onmouseout="this.style.opacity='0.7'"
               />
@@ -956,16 +956,16 @@ class DaxDuckDex {
     const total = this.allCharacters.length
 
     // Update page title
-    document.title = `DaxDuckDex - Collection of ${total} Dax Characters`
+    document.title = `DuckDuckDex - Collection of ${total} Dax Characters`
 
     const metaDescription = document.querySelector('meta[name="description"]')
     if (metaDescription) {
-      metaDescription.content = `DaxDuckDex - The ultimate collection of ${total} Dax characters from DuckDuckGo. Discover, explore and submit new characters in this comprehensive database.`
+      metaDescription.content = `DuckDuckDex - The ultimate collection of ${total} Dax characters from DuckDuckGo. Discover, explore and submit new characters in this comprehensive database.`
     }
 
     const ogTitle = document.querySelector('meta[property="og:title"]')
     if (ogTitle) {
-      ogTitle.content = `DaxDuckDex - Collection of ${total} Dax Characters`
+      ogTitle.content = `DuckDuckDex - Collection of ${total} Dax Characters`
     }
 
     const ogDescription = document.querySelector(
@@ -977,7 +977,7 @@ class DaxDuckDex {
 
     const twitterTitle = document.querySelector('meta[name="twitter:title"]')
     if (twitterTitle) {
-      twitterTitle.content = `DaxDuckDex - Collection of ${total} Dax Characters`
+      twitterTitle.content = `DuckDuckDex - Collection of ${total} Dax Characters`
     }
 
     const jsonLdScript = document.querySelector(
@@ -1537,7 +1537,7 @@ class RedditSubmissionManager {
 
   checkCharacterExists(characterName) {
     if (!this.daxDuckDexInstance || !this.daxDuckDexInstance.allCharacters) {
-      console.warn("DaxDuckDex data not available for duplicate check")
+      console.warn("DuckDuckDex data not available for duplicate check")
       return null
     }
 

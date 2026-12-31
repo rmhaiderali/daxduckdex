@@ -73,6 +73,17 @@ export default {
   async fetch(request, env, ctx) {
     try {
       const url = new URL(request.url)
+
+      if (
+        url.hostname === "www.duckduckdex.com" ||
+        url.hostname === "daxduckdex.rmha62.workers.dev"
+      ) {
+        url.protocol = "https:"
+        url.hostname = "duckduckdex.com"
+        url.port = ""
+        return Response.redirect(url.toString(), 301)
+      }
+
       const params = Object.fromEntries([...url.searchParams.entries()])
 
       const cookies = parseCookie(request.headers.get("cookie") || "")
@@ -388,7 +399,7 @@ export default {
         return new Response(null, { status: 200, headers })
       }
 
-      return new Response("Not Found", { status: 404 })
+      return env.ASSETS.fetch(request)
     } catch (e) {
       console.error(e)
       return errRes(serverError, { status: 500 })

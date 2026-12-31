@@ -5,6 +5,17 @@ export default defineConfig({
     name: "daxduckdex",
     compatibilityDate: "2026-10-06",
     entrypoint: "src/index.js",
+    assets: {
+      runWorkerFirst: [
+        "/*",
+        "!/api-old/*",
+        "!/css/*",
+        "!/img/*",
+        "!/js/*",
+        "!/favicondex.ico",
+        "!/holiday_logos.json",
+      ],
+    },
     observability: {
       enabled: true,
       logs: { enabled: true },
